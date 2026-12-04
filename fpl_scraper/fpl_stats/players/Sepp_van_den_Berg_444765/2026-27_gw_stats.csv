@@ -1,0 +1,13 @@
+element,position,player_code,first_name,second_name,fixture_code,total_points,modified,minutes,goals_scored,assists,clean_sheets,goals_conceded,own_goals,penalties_saved,penalties_missed,yellow_cards,red_cards,saves,bonus,bps,influence,creativity,threat,ict_index,clearances_blocks_interceptions,recoveries,tackles,defensive_contribution,starts,expected_goals,expected_assists,expected_goal_involvements,expected_goals_conceded,value,transfers_balance,selected,transfers_in,transfers_out,team_code
+85,DEF,444765,Sepp,van den Berg,2645196,0,False,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0.00,0.00,0.00,0.00,50,0,14391,0,0,94
+85,DEF,444765,Sepp,van den Berg,2645210,0,False,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0.00,0.00,0.00,0.00,50,-3978,10710,145,4123,94
+85,DEF,444765,Sepp,van den Berg,2645216,0,False,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0.00,0.00,0.00,0.00,49,-2342,8510,121,2463,94
+85,DEF,444765,Sepp,van den Berg,2645225,0,False,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0.00,0.00,0.00,0.00,49,-1184,7443,70,1254,94
+85,DEF,444765,Sepp,van den Berg,2645236,0,False,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0.00,0.00,0.00,0.00,49,-729,6772,37,766,94
+85,DEF,444765,Sepp,van den Berg,2645246,0,False,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0.00,0.00,0.00,0.00,49,-498,6320,72,570,94
+85,DEF,444765,Sepp,van den Berg,2645256,1,False,70,0,0,0,2,0,0,0,0,0,0,0,1,13.0,0.2,0.0,1.3,6,3,0,6,1,0.00,0.00,0.00,1.44,49,490,7007,648,158,94
+85,DEF,444765,Sepp,van den Berg,2645270,2,False,90,0,0,0,1,0,0,0,0,0,0,0,11,20.6,1.7,50.0,7.2,7,4,0,7,1,0.16,0.02,0.18,1.57,49,1028,8378,1294,266,94
+85,DEF,444765,Sepp,van den Berg,2645277,10,False,90,0,0,1,0,0,0,0,0,0,0,2,33,29.4,0.3,0.0,3.0,9,10,3,12,1,0.00,0.00,0.00,0.86,49,1389,11044,1819,430,94
+85,DEF,444765,Sepp,van den Berg,2645286,1,False,68,0,0,0,2,0,0,0,0,0,0,0,2,22.6,13.0,0.0,3.6,8,3,0,8,1,0.00,0.19,0.19,1.82,49,364,10339,1325,961,94
+85,DEF,444765,Sepp,van den Berg,2645297,6,False,90,0,0,1,0,0,0,0,0,0,0,0,28,15.6,2.2,2.0,2.0,5,8,0,5,1,0.00,0.01,0.01,0.23,49,786,11397,1297,511,94
+85,DEF,444765,Sepp,van den Berg,2645312,7,False,90,0,0,1,0,0,0,0,0,0,0,1,40,25.6,0.0,0.0,2.6,7,4,2,9,1,0.00,0.00,0.00,2.39,49,4281,17210,4801,520,94

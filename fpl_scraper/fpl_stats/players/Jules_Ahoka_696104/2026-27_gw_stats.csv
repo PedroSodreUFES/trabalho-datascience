@@ -1,0 +1,12 @@
+element,position,player_code,first_name,second_name,fixture_code,total_points,modified,minutes,goals_scored,assists,clean_sheets,goals_conceded,own_goals,penalties_saved,penalties_missed,yellow_cards,red_cards,saves,bonus,bps,influence,creativity,threat,ict_index,clearances_blocks_interceptions,recoveries,tackles,defensive_contribution,starts,expected_goals,expected_assists,expected_goal_involvements,expected_goals_conceded,value,transfers_balance,selected,transfers_in,transfers_out,team_code
+613,MID,696104,Jules,Ahoka,2645213,0,False,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0.00,0.00,0.00,0.00,45,2077,6052,2475,398,56
+613,MID,696104,Jules,Ahoka,2645216,0,False,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0.00,0.00,0.00,0.00,45,8884,27345,13182,4298,56
+613,MID,696104,Jules,Ahoka,2645233,0,False,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0.00,0.00,0.00,0.00,45,2550,29307,6933,4383,56
+613,MID,696104,Jules,Ahoka,2645241,0,False,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0.00,0.00,0.00,0.00,45,-1414,26173,2205,3619,56
+613,MID,696104,Jules,Ahoka,2645254,0,False,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0.00,0.00,0.00,0.00,45,-1479,24928,979,2458,56
+613,MID,696104,Jules,Ahoka,2645255,1,False,25,0,0,0,0,0,0,0,0,0,0,0,4,0.0,1.0,4.0,0.5,0,1,0,1,0,0.00,0.00,0.00,0.60,45,-347,24835,1008,1355,56
+613,MID,696104,Jules,Ahoka,2645274,0,False,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0.00,0.00,0.00,0.00,45,-411,24564,724,1135,56
+613,MID,696104,Jules,Ahoka,2645279,0,False,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0.00,0.00,0.00,0.00,44,-570,24053,593,1163,56
+613,MID,696104,Jules,Ahoka,2645294,4,False,86,0,0,1,0,0,0,0,1,0,0,0,18,18.0,6.4,0.0,2.4,4,6,4,14,0,0.00,0.02,0.02,0.66,44,-397,23782,442,839,56
+613,MID,696104,Jules,Ahoka,2645296,5,False,90,0,0,1,0,0,0,0,0,0,0,0,12,7.4,1.1,2.0,1.1,10,6,0,16,1,0.01,0.01,0.02,1.03,44,1491,25570,2443,952,56
+613,MID,696104,Jules,Ahoka,2645314,2,False,90,0,0,0,2,0,0,0,0,0,0,0,10,9.6,0.8,19.0,2.9,5,4,0,9,1,0.33,0.01,0.34,1.40,44,554,26218,1463,909,56

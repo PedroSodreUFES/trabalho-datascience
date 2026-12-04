@@ -1,0 +1,13 @@
+element,position,player_code,first_name,second_name,fixture_code,total_points,modified,minutes,goals_scored,assists,clean_sheets,goals_conceded,own_goals,penalties_saved,penalties_missed,yellow_cards,red_cards,saves,bonus,bps,influence,creativity,threat,ict_index,clearances_blocks_interceptions,recoveries,tackles,defensive_contribution,starts,expected_goals,expected_assists,expected_goal_involvements,expected_goals_conceded,value,transfers_balance,selected,transfers_in,transfers_out,team_code
+93,DEF,513086,Jannik,Schuster,2645196,0,False,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0.00,0.00,0.00,0.00,45,0,15125,0,0,94
+93,DEF,513086,Jannik,Schuster,2645210,0,False,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0.00,0.00,0.00,0.00,45,-1064,16511,142,1206,94
+93,DEF,513086,Jannik,Schuster,2645216,4,False,73,0,0,0,1,0,0,0,0,0,0,0,11,17.2,0.2,4.0,2.1,10,0,0,10,0,0.10,0.01,0.11,1.61,45,-1306,15267,166,1472,94
+93,DEF,513086,Jannik,Schuster,2645225,3,False,90,0,0,0,2,0,0,0,0,0,0,0,5,22.2,0.5,8.0,3.1,10,3,2,12,1,0.00,0.01,0.01,1.75,45,170,15722,905,735,94
+93,DEF,513086,Jannik,Schuster,2645236,14,False,90,0,1,1,0,0,0,0,0,0,0,3,43,53.0,10.8,4.0,6.8,15,3,1,16,1,0.00,0.52,0.52,0.83,45,-726,15098,349,1075,94
+93,DEF,513086,Jannik,Schuster,2645246,1,False,45,0,0,0,1,0,0,0,0,0,0,0,0,15.6,0.1,0.0,1.6,6,3,0,6,1,0.00,0.00,0.00,1.62,45,37365,70720,44213,6848,94
+93,DEF,513086,Jannik,Schuster,2645256,0,False,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0.00,0.00,0.00,0.00,45,-10315,56914,1894,12209,94
+93,DEF,513086,Jannik,Schuster,2645270,0,False,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0.00,0.00,0.00,0.00,45,-6735,50494,221,6956,94
+93,DEF,513086,Jannik,Schuster,2645277,0,False,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0.00,0.00,0.00,0.00,45,-2908,47521,736,3644,94
+93,DEF,513086,Jannik,Schuster,2645286,0,False,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0.00,0.00,0.00,0.00,45,-3957,43985,96,4053,94
+93,DEF,513086,Jannik,Schuster,2645297,0,False,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0.00,0.00,0.00,0.00,45,-2909,41214,121,3030,94
+93,DEF,513086,Jannik,Schuster,2645312,0,False,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0.00,0.00,0.00,0.00,44,-1661,39334,153,1814,94

@@ -1,0 +1,13 @@
+element,position,player_code,first_name,second_name,fixture_code,total_points,modified,minutes,goals_scored,assists,clean_sheets,goals_conceded,own_goals,penalties_saved,penalties_missed,yellow_cards,red_cards,saves,bonus,bps,influence,creativity,threat,ict_index,clearances_blocks_interceptions,recoveries,tackles,defensive_contribution,starts,expected_goals,expected_assists,expected_goal_involvements,expected_goals_conceded,value,transfers_balance,selected,transfers_in,transfers_out,team_code
+491,FWD,482973,Igor Jesus,Maciel da Cruz,2645200,2,False,90,0,0,0,1,0,0,0,0,0,0,0,8,5.2,6.8,31.0,4.3,2,1,0,3,1,0.22,0.02,0.24,0.47,60,0,389784,0,0,17
+491,FWD,482973,Igor Jesus,Maciel da Cruz,2645211,1,False,90,0,0,0,2,0,0,0,1,0,0,0,4,8.6,13.3,38.0,6.0,3,1,1,5,1,0.74,0.04,0.78,1.75,60,-48313,361702,10237,58550,17
+491,FWD,482973,Igor Jesus,Maciel da Cruz,2645224,1,False,31,0,0,0,0,0,0,0,0,0,0,0,3,1.2,0.4,0.0,0.2,0,0,1,1,0,0.00,0.00,0.00,0.26,59,-56312,307784,25411,81723,17
+491,FWD,482973,Igor Jesus,Maciel da Cruz,2645226,7,False,15,1,0,0,0,0,0,0,0,0,0,2,34,36.4,11.0,17.0,6.4,0,3,0,3,0,0.13,0.01,0.14,0.09,59,-61409,253573,12811,74220,17
+491,FWD,482973,Igor Jesus,Maciel da Cruz,2645243,1,False,31,0,0,0,0,0,0,0,0,0,0,0,4,3.4,9.2,14.0,2.7,0,3,0,3,0,0.16,0.01,0.17,0.04,58,37689,310521,70541,32852,17
+491,FWD,482973,Igor Jesus,Maciel da Cruz,2645249,0,False,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0.00,0.00,0.00,0.00,58,-67564,235441,13109,80673,17
+491,FWD,482973,Igor Jesus,Maciel da Cruz,2645263,0,False,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0.00,0.00,0.00,0.00,57,-64777,172641,161,64938,17
+491,FWD,482973,Igor Jesus,Maciel da Cruz,2645271,0,False,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0.00,0.00,0.00,0.00,57,-27709,146524,92,27801,17
+491,FWD,482973,Igor Jesus,Maciel da Cruz,2645277,0,False,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0.00,0.00,0.00,0.00,57,-18033,128586,133,18166,17
+491,FWD,482973,Igor Jesus,Maciel da Cruz,2645293,0,False,3,0,0,0,0,0,0,0,1,0,0,0,2,2.0,0.0,0.0,0.2,1,2,1,4,0,0.00,0.00,0.00,0.02,56,-7337,122179,188,7525,17
+491,FWD,482973,Igor Jesus,Maciel da Cruz,2645295,1,False,45,0,0,0,0,0,0,0,0,0,0,0,2,5.6,12.3,45.0,6.3,1,2,0,3,0,0.62,0.02,0.64,0.77,56,-2452,120455,1479,3931,17
+491,FWD,482973,Igor Jesus,Maciel da Cruz,2645313,6,False,71,1,0,0,1,0,0,0,0,0,0,0,38,41.2,3.1,19.0,6.3,3,2,2,7,1,0.08,0.01,0.09,0.93,56,-313,120432,1732,2045,17

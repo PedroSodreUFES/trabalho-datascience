@@ -1,0 +1,13 @@
+element,position,player_code,first_name,second_name,fixture_code,total_points,modified,minutes,goals_scored,assists,clean_sheets,goals_conceded,own_goals,penalties_saved,penalties_missed,yellow_cards,red_cards,saves,bonus,bps,influence,creativity,threat,ict_index,clearances_blocks_interceptions,recoveries,tackles,defensive_contribution,starts,expected_goals,expected_assists,expected_goal_involvements,expected_goals_conceded,value,transfers_balance,selected,transfers_in,transfers_out,team_code
+78,MID,560262,Junior,Kroupi,2645202,0,False,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0.00,0.00,0.00,0.00,75,0,42378,0,0,91
+78,MID,560262,Junior,Kroupi,2645205,0,False,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0.00,0.00,0.00,0.00,75,-12946,30734,462,13408,91
+78,MID,560262,Junior,Kroupi,2645223,0,False,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0.00,0.00,0.00,0.00,74,-7714,23655,246,7960,91
+78,MID,560262,Junior,Kroupi,2645225,0,False,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0.00,0.00,0.00,0.00,74,-3124,21026,197,3321,91
+78,MID,560262,Junior,Kroupi,2645235,0,False,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0.00,0.00,0.00,0.00,74,-1688,19554,141,1829,91
+78,MID,560262,Junior,Kroupi,2645247,0,False,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0.00,0.00,0.00,0.00,74,-985,18787,313,1298,91
+78,MID,560262,Junior,Kroupi,2645255,0,False,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0.00,0.00,0.00,0.00,73,-372,18501,174,546,91
+78,MID,560262,Junior,Kroupi,2645273,1,False,3,0,0,0,0,0,0,0,0,0,0,0,4,2.2,0.1,4.0,0.6,1,0,1,2,0,0.00,0.00,0.00,0.15,73,889,19476,1409,520,91
+78,MID,560262,Junior,Kroupi,2645275,4,False,22,0,1,0,0,0,0,0,0,0,0,0,21,28.2,23.8,0.0,5.2,3,0,0,3,0,0.00,0.28,0.28,0.24,73,22074,44995,24502,2428,91
+78,MID,560262,Junior,Kroupi,2645290,1,False,22,0,0,0,1,0,0,0,0,0,0,0,3,0.4,3.9,0.0,0.4,0,2,0,2,0,0.00,0.01,0.01,1.14,73,29427,72869,32765,3338,91
+78,MID,560262,Junior,Kroupi,2645295,1,False,21,0,0,0,0,0,0,0,0,0,0,0,1,0.4,0.9,2.0,0.3,1,0,0,1,0,0.00,0.01,0.01,1.18,73,16405,90042,23728,7323,91
+78,MID,560262,Junior,Kroupi,2645309,0,False,59,0,0,0,1,0,0,0,1,0,0,0,-1,0.2,5.1,17.0,2.2,0,1,0,1,1,0.60,0.02,0.62,0.85,73,-8555,80129,8060,16615,91

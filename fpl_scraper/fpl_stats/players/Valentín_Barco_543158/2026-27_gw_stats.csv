@@ -1,0 +1,13 @@
+element,position,player_code,first_name,second_name,fixture_code,total_points,modified,minutes,goals_scored,assists,clean_sheets,goals_conceded,own_goals,penalties_saved,penalties_missed,yellow_cards,red_cards,saves,bonus,bps,influence,creativity,threat,ict_index,clearances_blocks_interceptions,recoveries,tackles,defensive_contribution,starts,expected_goals,expected_assists,expected_goal_involvements,expected_goals_conceded,value,transfers_balance,selected,transfers_in,transfers_out,team_code
+568,MID,543158,Valentín,Barco,2645204,0,False,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0.00,0.00,0.00,0.00,55,0,12041,0,0,8
+568,MID,543158,Valentín,Barco,2645207,1,False,8,0,0,0,1,0,0,0,0,0,0,0,1,0.0,0.0,4.0,0.2,1,0,0,1,0,0.04,0.00,0.04,0.07,55,-1133,13561,528,1661,8
+568,MID,543158,Valentín,Barco,2645215,0,False,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0.00,0.00,0.00,0.00,55,-1018,13655,1055,2073,8
+568,MID,543158,Valentín,Barco,2645227,0,False,21,0,0,0,0,0,0,0,1,0,0,0,7,1.6,2.9,2.0,0.7,1,1,0,2,0,0.00,0.09,0.09,0.54,55,-591,13757,863,1454,8
+568,MID,543158,Valentín,Barco,2645236,2,False,86,0,0,0,2,0,0,0,0,0,0,0,21,11.2,4.3,5.0,2.1,2,4,3,9,1,0.03,0.02,0.05,2.22,54,-902,13260,477,1379,8
+568,MID,543158,Valentín,Barco,2645247,0,False,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0.00,0.00,0.00,0.00,54,-437,13256,349,786,8
+568,MID,543158,Valentín,Barco,2645258,0,False,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0.00,0.00,0.00,0.00,54,-574,12803,131,705,8
+568,MID,543158,Valentín,Barco,2645267,0,False,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0.00,0.00,0.00,0.00,54,-388,12470,90,478,8
+568,MID,543158,Valentín,Barco,2645278,1,False,3,0,0,0,0,0,0,0,0,0,0,0,1,1.2,3.5,4.0,0.9,0,1,1,2,0,0.51,0.00,0.51,0.06,54,-262,12265,109,371,8
+568,MID,543158,Valentín,Barco,2645294,0,False,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0.00,0.00,0.00,0.00,53,-171,12179,93,264,8
+568,MID,543158,Valentín,Barco,2645298,0,False,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0.00,0.00,0.00,0.00,53,-175,12107,96,271,8
+568,MID,543158,Valentín,Barco,2645313,0,False,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0.00,0.00,0.00,0.00,53,-124,12021,41,165,8

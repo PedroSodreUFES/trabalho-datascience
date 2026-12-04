@@ -1,0 +1,13 @@
+element,position,player_code,first_name,second_name,fixture_code,total_points,modified,minutes,goals_scored,assists,clean_sheets,goals_conceded,own_goals,penalties_saved,penalties_missed,yellow_cards,red_cards,saves,bonus,bps,influence,creativity,threat,ict_index,clearances_blocks_interceptions,recoveries,tackles,defensive_contribution,starts,expected_goals,expected_assists,expected_goal_involvements,expected_goals_conceded,value,transfers_balance,selected,transfers_in,transfers_out,team_code
+558,MID,204561,Xaver,Schlager,2645200,1,False,16,0,0,0,1,0,0,0,0,0,0,0,3,0.6,1.0,2.0,0.4,0,1,0,1,0,0.00,0.00,0.00,0.13,50,0,10065,0,0,17
+558,MID,204561,Xaver,Schlager,2645211,4,False,90,0,0,0,2,0,0,0,0,0,0,0,15,21.2,0.7,7.0,2.9,3,7,5,15,1,0.05,0.00,0.05,1.75,50,-986,9781,158,1144,17
+558,MID,204561,Xaver,Schlager,2645224,3,False,90,0,0,1,0,0,0,0,0,0,0,0,18,11.2,2.3,1.0,1.5,3,3,4,10,1,0.03,0.06,0.09,1.06,50,99,10377,1419,1320,17
+558,MID,204561,Xaver,Schlager,2645226,3,False,90,0,0,0,1,0,0,0,1,0,0,0,18,21.8,15.2,17.0,5.4,3,7,6,16,1,0.06,0.02,0.08,0.82,50,-224,10277,1040,1264,17
+558,MID,204561,Xaver,Schlager,2645243,2,False,90,0,0,0,1,0,0,0,0,0,0,0,16,13.6,5.8,4.0,2.3,2,3,2,7,1,0.05,0.10,0.15,0.67,50,1774,12605,3063,1289,17
+558,MID,204561,Xaver,Schlager,2645249,2,False,65,0,0,0,3,0,0,0,0,0,0,0,13,4.6,12.0,14.0,3.1,2,6,0,8,1,0.12,0.07,0.19,2.16,50,-1257,11060,391,1648,17
+558,MID,204561,Xaver,Schlager,2645263,4,False,90,0,0,0,1,0,0,0,0,0,0,0,16,18.4,21.2,1.0,4.1,2,5,7,14,1,0.01,0.00,0.01,1.14,50,-961,10223,112,1073,17
+558,MID,204561,Xaver,Schlager,2645271,4,False,90,0,0,0,1,0,0,0,0,0,0,0,17,16.6,25.9,6.0,4.9,3,8,4,15,1,0.03,0.15,0.18,0.46,50,87,10464,646,559,17
+558,MID,204561,Xaver,Schlager,2645277,1,False,45,0,0,0,1,0,0,0,0,0,0,0,2,0.0,1.6,2.0,0.2,0,4,0,4,1,0.02,0.01,0.03,0.15,50,-17,10424,669,686,17
+558,MID,204561,Xaver,Schlager,2645293,7,False,90,0,1,0,1,0,0,0,0,0,0,0,24,32.6,10.7,2.0,4.5,3,7,4,14,1,0.00,0.00,0.00,1.76,50,-616,9874,236,852,17
+558,MID,204561,Xaver,Schlager,2645295,1,False,45,0,0,0,0,0,0,0,0,0,0,0,7,13.4,15.0,6.0,3.4,3,2,1,6,0,0.10,0.23,0.33,0.77,50,-219,9775,682,901,17
+558,MID,204561,Xaver,Schlager,2645313,5,False,83,0,1,0,1,0,0,0,0,0,0,0,20,17.6,16.3,0.0,3.4,0,4,2,6,1,0.00,0.36,0.36,1.03,49,106,9944,660,554,17

@@ -1,0 +1,13 @@
+element,position,player_code,first_name,second_name,fixture_code,total_points,modified,minutes,goals_scored,assists,clean_sheets,goals_conceded,own_goals,penalties_saved,penalties_missed,yellow_cards,red_cards,saves,bonus,bps,influence,creativity,threat,ict_index,clearances_blocks_interceptions,recoveries,tackles,defensive_contribution,starts,expected_goals,expected_assists,expected_goal_involvements,expected_goals_conceded,value,transfers_balance,selected,transfers_in,transfers_out,team_code
+550,MID,699989,Djiamgone Jocelin Ta,Bi,2645199,0,False,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0.00,0.00,0.00,0.00,50,0,501,0,0,56
+550,MID,699989,Djiamgone Jocelin Ta,Bi,2645213,0,False,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0.00,0.00,0.00,0.00,50,-50,569,51,101,56
+550,MID,699989,Djiamgone Jocelin Ta,Bi,2645216,0,False,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0.00,0.00,0.00,0.00,50,-21,602,80,101,56
+550,MID,699989,Djiamgone Jocelin Ta,Bi,2645233,0,False,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0.00,0.00,0.00,0.00,50,-12,630,79,91,56
+550,MID,699989,Djiamgone Jocelin Ta,Bi,2645241,0,False,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0.00,0.00,0.00,0.00,50,-24,627,64,88,56
+550,MID,699989,Djiamgone Jocelin Ta,Bi,2645254,1,False,17,0,0,0,1,0,0,0,0,0,0,0,4,1.4,1.6,2.0,0.5,0,0,0,0,0,0.00,0.03,0.03,0.47,49,-14,653,75,89,56
+550,MID,699989,Djiamgone Jocelin Ta,Bi,2645255,0,False,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0.00,0.00,0.00,0.00,49,-11,642,24,35,56
+550,MID,699989,Djiamgone Jocelin Ta,Bi,2645274,0,False,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0.00,0.00,0.00,0.00,49,-12,637,16,28,56
+550,MID,699989,Djiamgone Jocelin Ta,Bi,2645279,0,False,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0.00,0.00,0.00,0.00,49,65,739,96,31,56
+550,MID,699989,Djiamgone Jocelin Ta,Bi,2645294,0,False,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0.00,0.00,0.00,0.00,49,-43,681,16,59,56
+550,MID,699989,Djiamgone Jocelin Ta,Bi,2645296,0,False,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0.00,0.00,0.00,0.00,49,4,687,41,37,56
+550,MID,699989,Djiamgone Jocelin Ta,Bi,2645314,1,False,8,0,0,0,0,0,0,0,0,0,0,0,3,0.2,0.0,0.0,0.0,0,1,0,1,0,0.00,0.00,0.00,0.00,49,-28,655,9,37,56

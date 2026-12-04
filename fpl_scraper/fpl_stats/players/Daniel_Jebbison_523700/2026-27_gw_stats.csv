@@ -1,0 +1,13 @@
+element,position,player_code,first_name,second_name,fixture_code,total_points,modified,minutes,goals_scored,assists,clean_sheets,goals_conceded,own_goals,penalties_saved,penalties_missed,yellow_cards,red_cards,saves,bonus,bps,influence,creativity,threat,ict_index,clearances_blocks_interceptions,recoveries,tackles,defensive_contribution,starts,expected_goals,expected_assists,expected_goal_involvements,expected_goals_conceded,value,transfers_balance,selected,transfers_in,transfers_out,team_code
+608,FWD,523700,Daniel,Jebbison,2645202,1,False,15,0,0,0,2,0,0,0,0,0,0,0,6,3.4,0.8,17.0,2.1,0,1,0,1,0,0.10,0.00,0.10,0.31,50,0,0,0,0,91
+608,FWD,523700,Daniel,Jebbison,2645205,0,False,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0.00,0.00,0.00,0.00,50,2056,4738,2477,421,91
+608,FWD,523700,Daniel,Jebbison,2645223,1,False,1,0,0,0,0,0,0,0,0,0,0,0,4,0.0,0.0,0.0,0.0,0,0,0,0,0,0.00,0.00,0.00,0.05,50,2512,9237,4510,1998,91
+608,FWD,523700,Daniel,Jebbison,2645225,0,False,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0.00,0.00,0.00,0.00,50,1502,11375,3390,1888,91
+608,FWD,523700,Daniel,Jebbison,2645235,1,False,15,0,0,0,0,0,0,0,0,0,0,0,3,0.2,0.8,4.0,0.5,0,0,0,0,0,0.00,0.00,0.00,0.25,50,-62,11675,1986,2048,91
+608,FWD,523700,Daniel,Jebbison,2645247,0,False,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0.00,0.00,0.00,0.00,50,91,12140,1540,1449,91
+608,FWD,523700,Daniel,Jebbison,2645255,0,False,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0.00,0.00,0.00,0.00,50,-276,11959,776,1052,91
+608,FWD,523700,Daniel,Jebbison,2645273,0,False,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0.00,0.00,0.00,0.00,50,-359,11732,574,933,91
+608,FWD,523700,Daniel,Jebbison,2645275,0,False,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0.00,0.00,0.00,0.00,50,-346,11449,646,992,91
+608,FWD,523700,Daniel,Jebbison,2645290,0,False,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0.00,0.00,0.00,0.00,50,-349,11231,411,760,91
+608,FWD,523700,Daniel,Jebbison,2645295,0,False,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0.00,0.00,0.00,0.00,50,-422,10870,388,810,91
+608,FWD,523700,Daniel,Jebbison,2645309,0,False,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0.00,0.00,0.00,0.00,50,-334,10573,145,479,91

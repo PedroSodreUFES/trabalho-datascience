@@ -1,0 +1,12 @@
+element,position,player_code,first_name,second_name,fixture_code,total_points,modified,minutes,goals_scored,assists,clean_sheets,goals_conceded,own_goals,penalties_saved,penalties_missed,yellow_cards,red_cards,saves,bonus,bps,influence,creativity,threat,ict_index,clearances_blocks_interceptions,recoveries,tackles,defensive_contribution,starts,expected_goals,expected_assists,expected_goal_involvements,expected_goals_conceded,value,transfers_balance,selected,transfers_in,transfers_out,team_code
+618,MID,119090,Leon,Goretzka,2645206,0,False,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0.00,0.00,0.00,0.00,60,205,386,212,7,7
+618,MID,119090,Leon,Goretzka,2645220,0,False,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0.00,0.00,0.00,0.00,60,2608,5084,3449,841,7
+618,MID,119090,Leon,Goretzka,2645226,0,False,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0.00,0.00,0.00,0.00,60,-1201,4178,901,2102,7
+618,MID,119090,Leon,Goretzka,2645244,0,False,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0.00,0.00,0.00,0.00,59,-1317,2971,47,1364,7
+618,MID,119090,Leon,Goretzka,2645246,0,False,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0.00,0.00,0.00,0.00,59,-496,2595,56,552,7
+618,MID,119090,Leon,Goretzka,2645262,1,False,18,0,0,0,0,0,0,0,0,0,0,0,5,10.8,0.5,2.0,1.3,6,2,1,9,0,0.07,0.01,0.08,0.43,59,62,2733,227,165,7
+618,MID,119090,Leon,Goretzka,2645266,1,False,8,0,0,0,0,0,0,0,0,0,0,0,2,0.0,1.1,0.0,0.1,1,0,0,1,0,0.00,0.00,0.00,0.26,59,211,3103,353,142,7
+618,MID,119090,Leon,Goretzka,2645276,2,False,65,0,0,0,1,0,0,0,0,0,0,0,8,2.8,1.9,13.0,1.8,1,2,1,4,1,0.12,0.01,0.13,1.93,59,352,3647,562,210,7
+618,MID,119090,Leon,Goretzka,2645292,7,False,77,1,0,0,2,0,0,0,0,0,0,0,31,27.0,15.4,33.0,7.5,1,2,0,3,1,0.27,0.13,0.40,2.29,59,118,3829,320,202,7
+618,MID,119090,Leon,Goretzka,2645296,2,False,72,0,0,1,0,0,0,0,1,0,0,0,10,4.8,3.8,9.0,1.8,3,4,1,8,1,0.17,0.07,0.24,0.14,59,2108,6420,2407,299,7
+618,MID,119090,Leon,Goretzka,2645310,1,False,12,0,0,0,0,0,0,0,0,0,0,0,2,0.0,0.5,1.0,0.0,0,1,0,1,0,0.02,0.02,0.04,0.19,59,459,7019,979,520,7

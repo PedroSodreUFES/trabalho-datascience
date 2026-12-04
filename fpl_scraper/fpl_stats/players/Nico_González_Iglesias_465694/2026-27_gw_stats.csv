@@ -1,0 +1,13 @@
+element,position,player_code,first_name,second_name,fixture_code,total_points,modified,minutes,goals_scored,assists,clean_sheets,goals_conceded,own_goals,penalties_saved,penalties_missed,yellow_cards,red_cards,saves,bonus,bps,influence,creativity,threat,ict_index,clearances_blocks_interceptions,recoveries,tackles,defensive_contribution,starts,expected_goals,expected_assists,expected_goal_involvements,expected_goals_conceded,value,transfers_balance,selected,transfers_in,transfers_out,team_code
+405,MID,465694,Nico,González Iglesias,2645202,0,False,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0.00,0.00,0.00,0.00,55,0,11878,0,0,4
+405,MID,465694,Nico,González Iglesias,2645214,2,False,70,0,0,1,0,0,0,0,1,0,0,0,9,7.2,29.5,0.0,3.7,2,2,0,4,1,0.00,0.20,0.20,0.74,55,645,15669,2387,1742,4
+405,MID,465694,Nico,González Iglesias,2645223,2,False,76,0,0,0,2,0,0,0,0,0,0,0,11,6.2,12.4,2.0,2.1,1,6,0,7,1,0.00,0.01,0.01,1.33,55,7163,26047,10136,2973,4
+405,MID,465694,Nico,González Iglesias,2645230,1,False,18,0,0,0,0,0,0,0,0,0,0,0,3,0.0,0.1,0.0,0.0,0,1,0,1,1,0.00,0.00,0.00,0.27,55,215,26871,3834,3619,4
+405,MID,465694,Nico,González Iglesias,2645242,0,False,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0.00,0.00,0.00,0.00,55,-5729,21094,1106,6835,4
+405,MID,465694,Nico,González Iglesias,2645248,7,False,90,0,1,0,4,0,0,0,0,0,0,2,33,41.2,69.9,0.0,11.1,1,4,4,9,1,0.00,0.22,0.22,1.47,55,-994,21072,1500,2494,4
+405,MID,465694,Nico,González Iglesias,2645262,3,False,90,0,0,0,1,0,0,0,1,0,0,0,11,11.4,5.0,4.0,2.0,2,7,3,12,1,0.05,0.06,0.11,1.57,55,591,21904,1739,1148,4
+405,MID,465694,Nico,González Iglesias,2645269,4,False,90,0,0,1,0,0,0,0,1,0,0,0,11,13.2,2.7,2.0,1.8,5,8,2,15,1,0.00,0.13,0.13,1.59,55,703,22835,1807,1104,4
+405,MID,465694,Nico,González Iglesias,2645283,2,False,63,0,0,0,1,0,0,0,0,0,0,0,11,6.4,2.8,0.0,0.9,2,3,1,6,1,0.00,0.02,0.02,2.34,55,802,24091,1941,1139,4
+405,MID,465694,Nico,González Iglesias,2645289,3,False,60,0,0,1,0,0,0,0,0,0,0,0,8,1.6,0.9,0.0,0.3,0,4,1,5,1,0.00,0.00,0.00,0.39,55,-362,23508,868,1230,4
+405,MID,465694,Nico,González Iglesias,2645303,0,False,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0.00,0.00,0.00,0.00,55,-1224,22384,337,1561,4
+405,MID,465694,Nico,González Iglesias,2645306,0,False,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0.00,0.00,0.00,0.00,55,-1007,21386,95,1102,4

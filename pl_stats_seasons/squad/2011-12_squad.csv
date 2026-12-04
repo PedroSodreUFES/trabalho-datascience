@@ -1,0 +1,848 @@
+playerId,displayName,firstName,lastName,shirtNumber,position,preferredFoot,nationality,isoCode,birthDate,birthCountry,age,height_cm,weight_kg,joinDate,onLoan,team_folder
+14422,Manuel Almunia,Manuel,Almunia,1.0,Goalkeeper,,Spain,ES,1977-05-19,,49,191.0,86.0,2004-07-14,False,Arsenal_3
+59936,Wojciech Szczesny,Wojciech,Szczesny,1.0,Goalkeeper,Right,Poland,PL,1990-04-18,Poland,36,195.0,90.0,2008-07-01,False,Arsenal_3
+37096,Lukasz Fabianski,Lukasz,Fabianski,21.0,Goalkeeper,Right,Poland,PL,1985-04-18,Poland,41,190.0,83.0,2007-07-01,False,Arsenal_3
+20487,Vito Mannone,Vito,Mannone,24.0,Goalkeeper,Right,Italy,IT,1988-03-02,,38,189.0,77.0,2005-07-04,False,Arsenal_3
+98980,Emiliano Martínez,Emiliano,Martínez,26.0,Goalkeeper,Right,Argentina,AR,1992-09-02,Argentina,34,195.0,88.0,2011-07-01,False,Arsenal_3
+77818,James Shea,James,Shea,60.0,Goalkeeper,,England,GB-ENG,1991-06-16,,35,185.0,76.0,2009-07-01,False,Arsenal_3
+45638,Pedro Botelho,Pedro Roberto,da Silva Botelho,,Defender,Left,Brazil,BR,1989-12-14,Brazil,36,188.0,80.0,2007-07-01,False,Arsenal_3
+37748,Bacary Sagna,Bacary,Sagna,3.0,Defender,Right,France,FR,1983-02-14,France,43,176.0,72.0,2007-07-12,False,Arsenal_3
+42427,Kieran Gibbs,Kieran,Gibbs,3.0,Defender,Left,England,GB-ENG,1989-09-26,,36,181.0,73.0,2006-07-01,False,Arsenal_3
+17127,Per Mertesacker,Per,Mertesacker,4.0,Defender,Right,Germany,DE,1984-09-29,Germany,41,198.0,90.0,2011-08-31,False,Arsenal_3
+15943,Thomas Vermaelen,Thomas,Vermaelen,5.0,Defender,Left,Belgium,BE,1985-11-14,Belgium,40,183.0,80.0,2009-06-19,False,Arsenal_3
+51507,Laurent Koscielny,Laurent,Koscielny,6.0,Defender,Right,France,FR,1985-09-10,France,40,186.0,75.0,2010-07-07,False,Arsenal_3
+57214,André Santos,André Clarindo,dos Santos,11.0,Defender,Left,Brazil,BR,1983-03-08,Brazil,43,180.0,73.0,2011-08-31,False,Arsenal_3
+13439,Sébastien Squillaci,Sébastien,Squillaci,18.0,Defender,Right,France,FR,1980-08-11,France,46,185.0,80.0,2010-08-26,False,Arsenal_3
+19160,Johan Djourou,Johan,Djourou,20.0,Defender,Right,Switzerland,CH,1987-01-18,Côte d'Ivoire,39,191.0,87.0,2004-08-01,False,Arsenal_3
+80254,Carl Jenkinson,Carl,Jenkinson,25.0,Defender,Right,England,GB-ENG,1992-02-08,England,34,185.0,77.0,2011-06-09,False,Arsenal_3
+59940,Kyle Bartley,Kyle,Bartley,35.0,Defender,Right,England,GB-ENG,1991-05-22,England,35,185.0,76.0,2007-07-31,False,Arsenal_3
+59939,Tom Cruise,Thomas,Cruise,36.0,Defender,,England,GB-ENG,1991-03-09,,35,183.0,81.0,2007-07-31,False,Arsenal_3
+88496,Daniel Boateng,Daniel,Boateng,42.0,Defender,,England,GB-ENG,1992-09-02,,34,183.0,78.0,2010-07-01,False,Arsenal_3
+41243,Gavin Hoyte,Gavin,Hoyte,45.0,Defender,,Trinidad & Tobago,TT,1990-06-06,,36,180.0,71.0,2006-07-01,False,Arsenal_3
+111169,Sead Hajrovic,Sead,Hajrovic,48.0,Defender,Right,Switzerland,CH,1993-06-04,Switzerland,33,184.0,79.0,2011-07-01,False,Arsenal_3
+90801,Ignasi Miquel,Ignasi,Miquel,51.0,Defender,Left,Spain,ES,1992-09-28,Spain,33,188.0,82.0,2010-07-01,False,Arsenal_3
+108012,Jernade Meade,Jernade,Meade,53.0,Defender,Left,Montserrat,MS,1992-10-25,England,33,160.0,70.0,2011-07-01,False,Arsenal_3
+86364,Li Ke,Nicholas,Yennaris,64.0,Defender,,China,CN,1993-05-24,England,33,171.0,70.0,2010-07-01,False,Arsenal_3
+88497,Chuks Aneke,Chuks,Aneke,,Midfielder,,England,GB-ENG,1993-07-03,,33,191.0,100.0,2010-07-01,False,Arsenal_3
+117216,Jeffrey Monakana,Jeffrey,Monakana,,Midfielder,Right,England,GB-ENG,1993-11-05,England,32,177.0,67.0,2011-07-01,False,Arsenal_3
+80588,Samuel Galindo,Samuel,Galindo,,Midfielder,Left,Bolivia,BO,1992-04-18,Bolivia,34,190.0,70.0,2010-01-15,False,Arsenal_3
+40564,Henri Lansbury,Henri,Lansbury,,Midfielder,Right,England,GB-ENG,1990-10-12,,35,183.0,78.0,2006-07-01,False,Arsenal_3
+8597,Tomas Rosicky,Tomas,Rosicky,7.0,Midfielder,,Czech Republic,CZ,1980-10-04,,45,178.0,65.0,2006-07-01,False,Arsenal_3
+41792,Aaron Ramsey,Aaron,Ramsey,8.0,Midfielder,Right,Wales,GB-WLS,1990-12-26,Wales,35,178.0,76.0,2008-07-01,False,Arsenal_3
+8758,Mikel Arteta,Mikel,Arteta,8.0,Midfielder,,Spain,ES,1982-03-26,,44,183.0,64.0,2011-08-31,False,Arsenal_3
+54102,Jack Wilshere,Jack,Wilshere,10.0,Midfielder,Left,England,GB-ENG,1992-01-01,England,34,172.0,68.0,2008-07-01,False,Arsenal_3
+81880,Alex Oxlade-Chamberlain,Alex,Oxlade-Chamberlain,15.0,Midfielder,Right,England,GB-ENG,1993-08-15,England,33,180.0,70.0,2011-08-08,False,Arsenal_3
+28440,Denilson,Denilson,Pereira Neves,15.0,Midfielder,,Brazil,BR,1988-02-16,,38,182.0,70.0,2006-08-31,False,Arsenal_3
+21091,Alexandre Song,Alexandre,Song,17.0,Midfielder,Right,Cameroon,CM,1987-09-09,Cameroon,38,185.0,74.0,2006-07-01,False,Arsenal_3
+13227,Andrey Arshavin,Andrey,Arshavin,23.0,Midfielder,,Russia,RU,1981-05-29,Russia,45,172.0,69.0,2009-02-03,False,Arsenal_3
+28566,Abou Diaby,Vassiriki,Abou Diaby,24.0,Midfielder,,France,FR,1986-05-11,,40,191.0,75.0,2006-01-13,False,Arsenal_3
+56861,Emmanuel Frimpong,Emmanuel,Frimpong,26.0,Midfielder,Right,Ghana,GH,1992-01-10,Ghana,34,178.0,67.0,2008-08-01,False,Arsenal_3
+13594,Yossi Benayoun,Yossi,Benayoun,30.0,Midfielder,,Israel,IL,1980-05-05,,46,178.0,70.0,2011-08-31,True,Arsenal_3
+92372,Ryo Miyaichi,Ryo,Miyaichi,31.0,Midfielder,Right,Japan,JP,1992-12-14,Japan,33,183.0,78.0,2011-01-01,False,Arsenal_3
+56864,Francis Coquelin,Francis,Coquelin,34.0,Midfielder,Right,France,FR,1991-05-13,France,35,176.0,74.0,2008-09-01,False,Arsenal_3
+111571,Thomas Eisfeld,Thomas,Eisfeld,42.0,Midfielder,Right,Germany,DE,1993-01-18,Germany,33,177.0,76.0,2012-01-31,False,Arsenal_3
+66587,Craig Eastmond,Craig,Eastmond,44.0,Midfielder,,England,GB-ENG,1990-12-09,England,35,173.0,75.0,2007-07-31,False,Arsenal_3
+59937,Conor Henderson,Conor,Henderson,50.0,Midfielder,Left,Ireland,IE,1991-09-08,,35,185.0,76.0,2008-07-01,False,Arsenal_3
+90802,Oguzhan Özyakup,Oguzhan,Özyakup,53.0,Midfielder,Right,Turkey,TR,1992-09-23,Netherlands,33,180.0,75.0,2010-09-01,False,Arsenal_3
+92984,Wellington Silva,Wellington,Alves da Silva,,Forward,Right,Brazil,BR,1993-01-06,Brazil,33,173.0,65.0,2011-01-01,False,Arsenal_3
+12297,Robin van Persie,Robin,van Persie,10.0,Forward,Left,Netherlands,NL,1983-08-06,Netherlands,43,183.0,71.0,2004-05-16,False,Arsenal_3
+38401,Carlos Vela,Carlos,Vela,11.0,Forward,Left,Mexico,MX,1989-03-01,Mexico,37,177.0,77.0,2005-07-01,False,Arsenal_3
+20467,Theo Walcott,Theo,Walcott,14.0,Forward,Right,England,GB-ENG,1989-03-16,England,37,176.0,68.0,2006-01-20,False,Arsenal_3
+27697,Nicklas Bendtner,Nicklas,Bendtner,23.0,Forward,Right,Denmark,DK,1988-01-16,Denmark,38,193.0,84.0,2005-07-01,False,Arsenal_3
+43274,Gervinho,Gervais,Kouassi,27.0,Forward,Right,Cote d’Ivoire,CI,1987-05-27,Côte d'Ivoire,39,179.0,66.0,2011-07-11,False,Arsenal_3
+15675,Marouane Chamakh,Marouane,Chamakh,29.0,Forward,,Morocco,MA,1984-01-10,,42,185.0,70.0,2010-07-01,False,Arsenal_3
+36968,Park Chu-Young,Chu-Young,Park,30.0,Forward,Right,South Korea,KR,1985-07-10,Korea Republic,41,182.0,75.0,2011-08-31,False,Arsenal_3
+99127,Joel Campbell,Joel,Campbell,35.0,Forward,Left,Costa Rica,CR,1992-06-26,Costa Rica,34,178.0,71.0,2011-08-19,False,Arsenal_3
+88498,Benik Afobe,Benik,Afobe,36.0,Forward,,DR Congo,CD,1993-02-12,England,33,183.0,78.0,2010-09-01,False,Arsenal_3
+59941,Rhys Murphy,Rhys,Murphy,50.0,Forward,,Ireland,IE,1990-11-06,England,35,182.0,76.0,2008-07-01,False,Arsenal_3
+59942,Sanchez Watt,Herschel,Sanchez Watt,62.0,Forward,,England,GB-ENG,1991-02-14,England,35,180.0,70.0,2007-07-31,False,Arsenal_3
+116221,Sebastian Usai,Sebastian,Usai,,Goalkeeper,,Australia,AU,1990-02-28,,36,190.0,64.0,2011-07-01,False,Blackburn_5
+1801,Paul Robinson,Paul,Robinson,1.0,Goalkeeper,,England,GB-ENG,1979-10-15,,46,193.0,90.0,2008-07-25,False,Blackburn_5
+10954,Mark Bunn,Mark,Bunn,22.0,Goalkeeper,,England,GB-ENG,1984-11-16,,41,183.0,77.0,2008-09-01,False,Blackburn_5
+88658,Jake Kean,Jake,Kean,34.0,Goalkeeper,,England,GB-ENG,1991-02-04,,35,193.0,76.0,2009-07-01,False,Blackburn_5
+12443,Bradley Orr,Bradley,Orr,,Defender,,England,GB-ENG,1982-11-01,England,43,186.0,89.0,2012-01-31,False,Blackburn_5
+61023,Bruno Ribeiro,Bruno,de Paula Ribeiro Ingrácia,,Defender,Right,Brazil,BR,1983-04-01,Brazil,43,172.0,67.0,2011-08-12,False,Blackburn_5
+103903,Adam Henley,Adam,Henley,2.0,Defender,,Wales,GB-WLS,1994-06-14,USA,32,178.0,80.0,2011-08-01,False,Blackburn_5
+4142,Míchel Salgado,Míchel,Salgado,2.0,Defender,,Spain,ES,1975-10-22,Spain,50,176.0,75.0,2009-08-19,False,Blackburn_5
+28654,Martin Olsson,Martin,Olsson,3.0,Defender,Left,Sweden,SE,1988-05-17,Sweden,38,178.0,81.0,2006-01-31,False,Blackburn_5
+83428,Grant Hanley,Grant,Hanley,5.0,Defender,Right,Scotland,GB-SCT,1991-11-20,Scotland,34,187.0,81.0,2009-07-01,False,Blackburn_5
+19188,Scott Dann,Scott,Dann,16.0,Defender,Right,England,GB-ENG,1987-02-14,,39,188.0,76.0,2011-08-31,False,Blackburn_5
+8371,Gaël Givet,Gaël,Givet,31.0,Defender,,France,FR,1981-10-09,,44,181.0,75.0,2009-06-01,False,Blackburn_5
+93593,Myles Anderson,Myles,Anderson,35.0,Defender,,England,GB-ENG,1990-01-09,,36,193.0,80.0,2011-07-01,False,Blackburn_5
+119214,Ryan Edwards,Ryan,Edwards,43.0,Defender,,England,GB-ENG,1993-10-07,,32,192.0,73.0,2011-07-01,False,Blackburn_5
+92488,Jason Lowe,Jason,Lowe,6.0,Midfielder,,England,GB-ENG,1991-09-02,,35,183.0,80.0,2011-01-01,False,Blackburn_5
+1274,David Dunn,David,Dunn,8.0,Midfielder,,England,GB-ENG,1979-12-27,,46,178.0,78.0,2007-01-17,False,Blackburn_5
+13524,Vince Grella,Vince,Grella,11.0,Midfielder,Right,Australia,AU,1979-10-05,Australia,46,183.0,79.0,2008-08-26,False,Blackburn_5
+56944,Radosav Petrovic,Radosav,Petrovic,11.0,Midfielder,Right,Serbia,RS,1989-03-08,Serbia,37,193.0,83.0,2011-08-09,False,Blackburn_5
+16058,Morten Pedersen,Morten,Pedersen,12.0,Midfielder,,Norway,NO,1981-09-08,,45,183.0,74.0,2004-08-27,False,Blackburn_5
+51887,Marcus Olsson,Marcus,Olsson,14.0,Midfielder,Left,Sweden,SE,1988-05-17,Sweden,38,180.0,68.0,2012-01-31,False,Blackburn_5
+49323,Steven Nzonzi,Steven,Nzonzi,15.0,Midfielder,Right,France,FR,1988-12-15,France,37,196.0,75.0,2009-06-30,False,Blackburn_5
+49806,Junior Hoilett,Junior,Hoilett,23.0,Midfielder,Right,Canada,CA,1990-06-05,Canada,36,174.0,70.0,2009-07-01,False,Blackburn_5
+87860,Josh Morris,Josh,Morris,24.0,Midfielder,,England,GB-ENG,1991-09-30,,34,182.0,73.0,2010-07-01,False,Blackburn_5
+38159,Herold Goulon,Herold,Goulon,26.0,Midfielder,Right,France,FR,1988-06-12,France,38,195.0,85.0,2010-10-22,False,Blackburn_5
+58900,Mauro Formica,Mauro,Formica,33.0,Midfielder,Right,Argentina,AR,1988-04-04,Argentina,38,176.0,73.0,2011-01-31,False,Blackburn_5
+19602,Simon Vukcevic,Simon,Vukcevic,33.0,Midfielder,,Montenegro,ME,1986-01-29,,40,179.0,77.0,2011-08-23,False,Blackburn_5
+56996,Amine Linganzi,Amine,Linganzi,36.0,Midfielder,,Congo,CG,1989-11-16,Algeria,36,186.0,81.0,2010-01-28,False,Blackburn_5
+92792,Robbie Cotton,Robbie,Cotton,37.0,Midfielder,,England,GB-ENG,1994-09-15,,31,180.0,70.0,2010-07-01,False,Blackburn_5
+89328,Jordan Slew,Jordan,Slew,,Forward,,England,GB-ENG,1992-09-07,,34,191.0,81.0,2011-08-31,False,Blackburn_5
+35865,Anthony Modeste,Anthony,Modeste,9.0,Forward,Right,France,FR,1988-04-14,France,38,187.0,84.0,2012-01-19,True,Blackburn_5
+86168,Rubén Rochina,Rubén,Rochina,23.0,Forward,Left,Spain,ES,1991-03-23,Spain,35,182.0,76.0,2011-01-31,False,Blackburn_5
+13239,Yakubu,Yakubu,Aiyegbeni,24.0,Forward,,Nigeria,NG,1982-11-22,,43,183.0,83.0,2011-08-31,False,Blackburn_5
+40501,Nick Blackman,Nick,Blackman,29.0,Forward,Left,Barbados,BB,1989-11-11,England,36,187.0,80.0,2009-01-12,False,Blackburn_5
+59618,Zac Aley,Zac,Aley,37.0,Forward,,England,GB-ENG,1991-08-17,,35,180.0,71.0,2010-03-01,False,Blackburn_5
+28157,David Goodwillie,David,Goodwillie,38.0,Forward,Right,Scotland,GB-SCT,1989-03-28,,37,175.0,71.0,2011-08-03,False,Blackburn_5
+111138,Tim Payne,Tim,Payne,41.0,Forward,,New Zealand,NZ,1994-01-10,,32,179.0,73.0,2012-01-17,False,Blackburn_5
+45175,Ádám Bogdán,Ádám,Bogdán,1.0,Goalkeeper,,Hungary,HU,1987-09-27,Hungary,38,193.0,82.0,2007-08-01,False,Bolton_30
+1344,Jussi Jääskeläinen,Jussi,Jääskeläinen,22.0,Goalkeeper,,Finland,FI,1975-04-19,,51,191.0,81.0,1997-11-11,False,Bolton_30
+88731,Rob Lainton,Rob,Lainton,26.0,Goalkeeper,,England,GB-ENG,1989-10-12,,36,185.0,79.0,2010-08-01,False,Bolton_30
+110578,Jay Lynch,Jay,Lynch,34.0,Goalkeeper,,England,GB-ENG,1993-03-31,,33,188.0,85.0,2011-07-01,False,Bolton_30
+101642,Rhys Bennett,Rhys,Bennett,,Defender,,England,GB-ENG,1991-09-01,,35,191.0,74.0,2011-07-01,False,Bolton_30
+28183,Grétar Steinsson,Grétar,Steinsson,2.0,Defender,,Iceland,IS,1982-01-09,,44,189.0,78.0,2008-01-15,False,Bolton_30
+12780,Tyrone Mears,Tyrone,Mears,2.0,Defender,,Jamaica,JM,1983-02-18,England,43,181.0,74.0,2011-07-29,False,Bolton_30
+82263,Marcos Alonso,Marcos,Alonso,3.0,Defender,Left,Spain,ES,1990-12-28,Spain,35,188.0,84.0,2010-07-27,False,Bolton_30
+2004,Paul Robinson,Paul,Robinson,4.0,Defender,,England,GB-ENG,1978-12-14,,47,175.0,72.0,2010-01-30,False,Bolton_30
+82514,Tim Ream,Tim,Ream,5.0,Defender,Left,United States,US,1987-10-05,USA,38,183.0,80.0,2012-01-25,False,Bolton_30
+60938,Gregg Wylde,Gregg,Wylde,11.0,Defender,,Scotland,GB-SCT,1991-03-23,Scotland,35,176.0,70.0,2012-03-19,False,Bolton_30
+1587,Zat Knight,Zat,Knight,12.0,Defender,,England,GB-ENG,1980-05-02,England,46,199.0,103.0,2009-07-25,False,Bolton_30
+7712,Sam Ricketts,Sam,Ricketts,18.0,Defender,,Wales,GB-WLS,1981-10-11,,44,185.0,76.0,2009-07-25,False,Bolton_30
+105322,Joe Riley,Joe,Riley,20.0,Defender,,England,GB-ENG,1991-10-13,,34,184.0,71.0,2011-08-23,False,Bolton_30
+80235,Dedryck Boyata,Dedryck,Boyata,25.0,Defender,Right,Belgium,BE,1990-11-28,Belgium,35,188.0,84.0,2011-08-26,True,Bolton_30
+19958,David Wheater,David,Wheater,31.0,Defender,,England,GB-ENG,1987-02-14,,39,196.0,82.0,2011-01-20,False,Bolton_30
+105088,Adam Blakeman,Adam,Blakeman,33.0,Defender,,England,GB-ENG,1991-12-03,,34,175.0,72.0,2011-07-01,False,Bolton_30
+80986,Mark Connolly,Mark,Connolly,33.0,Defender,,Ireland,IE,1991-12-16,Republic of Ireland,34,185.0,74.0,2009-07-01,False,Bolton_30
+111574,Graeme MacGregor,Graeme,MacGregor,,Midfielder,,Scotland,GB-SCT,1993-06-14,,33,175.0,74.0,2011-07-01,False,Bolton_30
+27696,Fabrice Muamba,Fabrice,Muamba,6.0,Midfielder,,England,GB-ENG,1988-04-06,,38,188.0,78.0,2008-06-01,False,Bolton_30
+98464,Josh Vela,Josh,Vela,6.0,Midfielder,,England,GB-ENG,1993-12-14,,32,181.0,73.0,2010-07-01,False,Bolton_30
+18428,Chris Eagles,Chris,Eagles,7.0,Midfielder,,England,GB-ENG,1985-11-19,,40,183.0,70.0,2011-07-29,False,Bolton_30
+10089,Martin Petrov,Martin,Petrov,10.0,Midfielder,Left,Bulgaria,BG,1979-01-15,Bulgaria,47,180.0,77.0,2010-07-01,False,Bolton_30
+1307,Ricardo Gardner,Ricardo,Gardner,11.0,Midfielder,,Jamaica,JM,1978-09-25,,47,175.0,70.0,1998-07-01,False,Bolton_30
+19930,Mark Davies,Mark,Davies,16.0,Midfielder,,England,GB-ENG,1988-02-18,,38,180.0,74.0,2009-01-26,False,Bolton_30
+14668,Nigel Reo-Coker,Nigel,Reo-Coker,19.0,Midfielder,,England,GB-ENG,1984-05-14,England,42,176.0,78.0,2011-07-27,False,Bolton_30
+1615,Robbie Blake,Robbie,Blake,20.0,Midfielder,,England,GB-ENG,1976-03-04,,50,175.0,76.0,2010-07-01,False,Bolton_30
+15188,Darren Pratley,Darren,Pratley,21.0,Midfielder,,England,GB-ENG,1985-04-22,,41,185.0,69.0,2011-07-01,False,Bolton_30
+19948,Stuart Holden,Stuart,Holden,22.0,Midfielder,,United States,US,1985-08-01,,41,178.0,73.0,2010-01-25,False,Bolton_30
+1589,Sean Davis,Sean,Davis,23.0,Midfielder,,England,GB-ENG,1979-09-20,,46,175.0,76.0,2009-07-01,False,Bolton_30
+75773,Lee Chung-Yong,Chung-Yong,Lee,27.0,Midfielder,Right,South Korea,KR,1988-07-02,Korea Republic,38,180.0,70.0,2009-08-14,False,Bolton_30
+92372,Ryo Miyaichi,Ryo,Miyaichi,30.0,Midfielder,Right,Japan,JP,1992-12-14,Japan,33,183.0,78.0,2012-01-31,True,Bolton_30
+15395,Tuncay Sanli,Tuncay,Sanli,9.0,Forward,,Turkey,TR,1982-01-16,Türkiye,44,182.0,70.0,2011-08-11,True,Bolton_30
+38328,David N'Gog,David,N'Gog,9.0,Forward,Right,France,FR,1989-04-01,France,37,190.0,76.0,2011-08-31,False,Bolton_30
+3630,Kevin Davies,Kevin,Davies,14.0,Forward,,England,GB-ENG,1977-03-26,,49,183.0,82.0,2003-07-23,False,Bolton_30
+9765,Ivan Klasnic,Ivan,Klasnic,17.0,Forward,Left,Croatia,HR,1980-01-29,Germany,46,186.0,82.0,2010-06-02,False,Bolton_30
+66978,Marvin Sordell,Marvin,Sordell,19.0,Forward,,England,GB-ENG,1991-02-17,England,35,178.0,80.0,2012-01-31,False,Bolton_30
+92805,Michael O'Halloran,Michael,O'Halloran,30.0,Forward,,Scotland,GB-SCT,1991-01-06,,35,188.0,79.0,2010-07-01,False,Bolton_30
+79287,Tom Eaves,Tom,Eaves,32.0,Forward,Right,England,GB-ENG,1992-01-14,,34,191.0,86.0,2010-08-12,False,Bolton_30
+51929,Temitope Obadeyi,Temitope,Obadeyi,35.0,Forward,Right,England,GB-ENG,1989-10-29,England,36,179.0,75.0,2008-08-01,False,Bolton_30
+110932,Jack Sampson,Jack,Sampson,37.0,Forward,,England,GB-ENG,1993-04-14,,33,188.0,82.0,2011-07-01,False,Bolton_30
+11334,Petr Cech,Petr,Cech,1.0,Goalkeeper,Left,Czech Republic,CZ,1982-05-20,Czechia,44,196.0,90.0,2004-07-01,False,Chelsea_8
+60772,Thibaut Courtois,Thibaut,Courtois,13.0,Goalkeeper,Left,Belgium,BE,1992-05-11,Belgium,34,200.0,96.0,2011-07-21,False,Chelsea_8
+17694,Ross Turnbull,Ross,Turnbull,22.0,Goalkeeper,,England,GB-ENG,1985-01-04,,41,193.0,85.0,2009-07-02,False,Chelsea_8
+108132,Jamal Blackman,Jamal,Blackman,27.0,Goalkeeper,,England,GB-ENG,1993-10-23,England,32,199.0,92.0,2010-07-01,False,Chelsea_8
+49404,Rhys Taylor,Rhys,Taylor,30.0,Goalkeeper,,Wales,GB-WLS,1990-04-07,,36,188.0,85.0,2007-07-01,False,Chelsea_8
+68250,Matej Delac,Matej,Delac,40.0,Goalkeeper,Right,Croatia,HR,1992-08-20,Bosnia and Herzegovina,34,190.0,80.0,2010-07-01,False,Chelsea_8
+37634,Henrique Hilário,Henrique Hilário,Meireles Alves Sampaio,40.0,Goalkeeper,,Portugal,PT,1975-10-21,,50,189.0,85.0,2006-06-01,False,Chelsea_8
+95744,Sam Walker,Sam,Walker,43.0,Goalkeeper,,England,GB-ENG,1991-10-02,,34,199.0,78.0,2010-07-01,False,Chelsea_8
+112991,Kenneth Omeruo,Kenneth,Omeruo,,Defender,Right,Nigeria,NG,1993-10-17,Nigeria,32,185.0,81.0,2012-01-08,False,Chelsea_8
+84482,Tomás Kalas,Tomás,Kalas,,Defender,Right,Czech Republic,CZ,1993-05-15,Czechia,33,183.0,80.0,2010-07-07,False,Chelsea_8
+82387,Ben Gordon,Ben,Gordon,,Defender,,England,GB-ENG,1991-03-02,,35,181.0,75.0,2009-07-01,False,Chelsea_8
+41135,Branislav Ivanovic,Branislav,Ivanovic,2.0,Defender,Right,Serbia,RS,1984-02-22,Yugoslavia,42,185.0,80.0,2008-01-16,False,Chelsea_8
+3785,Ashley Cole,Ashley,Cole,3.0,Defender,Left,England,GB-ENG,1980-12-20,England,45,176.0,66.0,2006-08-31,False,Chelsea_8
+41270,David Luiz,David Luiz,Moreira Marinho,4.0,Defender,Right,Brazil,BR,1987-04-22,Brazil,39,188.0,84.0,2011-01-31,False,Chelsea_8
+11278,José Bosingwa,José,Bosingwa da Silva,17.0,Defender,Right,Portugal,PT,1982-08-24,Congo DR,44,183.0,75.0,2008-07-01,False,Chelsea_8
+16734,Paulo Ferreira,Paulo Renato,Rebocho Ferreira,19.0,Defender,,Portugal,PT,1979-01-18,,47,181.0,76.0,2004-07-01,False,Chelsea_8
+19419,Gary Cahill,Gary,Cahill,24.0,Defender,Right,England,GB-ENG,1985-12-19,England,40,193.0,86.0,2012-01-16,False,Chelsea_8
+1718,John Terry,John,Terry,26.0,Defender,,England,GB-ENG,1980-12-07,England,45,187.0,90.0,1997-07-01,False,Chelsea_8
+42428,Sam Hutchinson,Sam,Hutchinson,27.0,Defender,,England,GB-ENG,1989-08-03,,37,182.0,73.0,2006-07-01,False,Chelsea_8
+40146,Ryan Bertrand,Ryan,Bertrand,34.0,Defender,Left,England,GB-ENG,1989-08-05,,37,179.0,85.0,2005-07-01,False,Chelsea_8
+74230,Patrick van Aanholt,Patrick,van Aanholt,38.0,Defender,Left,Netherlands,NL,1990-08-29,Netherlands,36,176.0,74.0,2007-06-01,False,Chelsea_8
+77453,Jeffrey Bruma,Jeffrey,Bruma,43.0,Defender,Right,Netherlands,NL,1991-11-13,Netherlands,34,189.0,88.0,2009-09-14,False,Chelsea_8
+89082,Billy Clifford,Billy,Clifford,47.0,Defender,,England,GB-ENG,1992-10-18,,33,170.0,65.0,2010-09-01,False,Chelsea_8
+120159,Rohan Ince,Rohan,Ince,51.0,Defender,,Montserrat,MS,1992-11-08,,33,191.0,80.0,2011-07-01,False,Chelsea_8
+78056,Oriol Romeu,Oriol,Romeu,,Midfielder,Right,Spain,ES,1991-09-24,Spain,34,183.0,83.0,2011-08-04,False,Chelsea_8
+88821,Josh McEachran,Josh,McEachran,,Midfielder,,England,GB-ENG,1993-03-01,England,33,178.0,66.0,2010-07-01,False,Chelsea_8
+71963,Ulises Dávila,Ulises,Dávila,,Midfielder,,Mexico,MX,1991-04-13,Mexico,35,172.0,65.0,2011-08-28,False,Chelsea_8
+59325,Gaël Kakuta,Gaël,Kakuta,,Midfielder,Left,DR Congo,CD,1991-06-21,France,35,173.0,72.0,2009-01-16,False,Chelsea_8
+8442,Michael Essien,Michael,Essien,5.0,Midfielder,Right,Ghana,GH,1982-12-03,Ghana,43,183.0,78.0,2005-08-19,False,Chelsea_8
+53392,Ramires,Ramires,Santos do Nascimento,7.0,Midfielder,Right,Brazil,BR,1987-03-24,Brazil,39,180.0,73.0,2010-08-13,False,Chelsea_8
+2051,Frank Lampard,Frank,Lampard,8.0,Midfielder,,England,GB-ENG,1978-06-20,England,48,184.0,89.0,2001-07-01,False,Chelsea_8
+43670,Juan Mata,Juan,Mata,10.0,Midfielder,Left,Spain,ES,1988-04-28,Spain,38,170.0,63.0,2011-08-24,False,Chelsea_8
+28495,John Obi Mikel,Mikel John,Obi,12.0,Midfielder,Right,Nigeria,NG,1987-04-22,Nigeria,39,188.0,83.0,2006-07-19,False,Chelsea_8
+61366,Kevin De Bruyne,Kevin,De Bruyne,14.0,Midfielder,Right,Belgium,BE,1991-06-28,Belgium,35,181.0,68.0,2012-01-30,False,Chelsea_8
+10425,Florent Malouda,Florent,Malouda,15.0,Midfielder,,France,FR,1980-06-13,,46,184.0,73.0,2007-07-10,False,Chelsea_8
+19921,Raul Meireles,Raul José,Trindade Meireles,16.0,Midfielder,Both,Portugal,PT,1983-03-17,Portugal,43,179.0,65.0,2011-08-31,False,Chelsea_8
+89085,Nathaniel Chalobah,Nathaniel,Chalobah,29.0,Midfielder,Right,England,GB-ENG,1994-12-12,Sierra Leone,31,187.0,80.0,2010-07-01,False,Chelsea_8
+13594,Yossi Benayoun,Yossi,Benayoun,30.0,Midfielder,,Israel,IL,1980-05-05,,46,178.0,70.0,2010-07-02,False,Chelsea_8
+111565,Lucas Piazón,Gustavo Lucas,Domingues Piazón,34.0,Midfielder,Right,Brazil,BR,1994-01-20,Brazil,32,183.0,78.0,2011-07-01,False,Chelsea_8
+90444,Conor Clifford,Conor,Clifford,48.0,Midfielder,,Ireland,IE,1991-10-01,,34,173.0,66.0,2010-07-01,False,Chelsea_8
+84226,Milan Lalkovic,Milan,Lalkovic,64.0,Midfielder,,Slovakia,SK,1992-12-09,Slovakia,33,174.0,64.0,2010-07-05,False,Chelsea_8
+106617,Patrick Bamford,Patrick,Bamford,,Forward,Left,England,GB-ENG,1993-09-05,,33,185.0,71.0,2012-01-31,False,Chelsea_8
+14402,Fernando Torres,Fernando,Torres,9.0,Forward,Right,Spain,ES,1984-03-20,Spain,42,186.0,79.0,2011-01-31,False,Chelsea_8
+12303,Didier Drogba,Didier,Drogba,11.0,Forward,,Cote d’Ivoire,CI,1978-03-11,Côte d'Ivoire,48,189.0,91.0,2004-07-20,False,Chelsea_8
+66749,Romelu Lukaku,Romelu,Lukaku,18.0,Forward,Left,Belgium,BE,1993-05-13,Belgium,33,191.0,93.0,2011-08-18,False,Chelsea_8
+37352,Salomon Kalou,Salomon,Kalou,21.0,Forward,Right,Cote d’Ivoire,CI,1985-08-05,Côte d'Ivoire,41,185.0,79.0,2006-05-30,False,Chelsea_8
+40755,Daniel Sturridge,Daniel,Sturridge,23.0,Forward,Left,England,GB-ENG,1989-09-01,England,37,188.0,76.0,2009-07-02,False,Chelsea_8
+91515,Adam Coombes,Adam,Coombes,60.0,Forward,,England,GB-ENG,1991-06-19,,35,178.0,70.0,2010-07-01,False,Chelsea_8
+41080,Ján Mucha,Ján,Mucha,1.0,Goalkeeper,Right,Slovakia,SK,1982-12-05,Slovakia,43,189.0,87.0,2010-07-01,False,Everton_11
+5700,Marcus Hahnemann,Marcus,Hahnemann,12.0,Goalkeeper,,United States,US,1972-06-15,USA,54,191.0,100.0,2011-09-23,False,Everton_11
+15337,Tim Howard,Tim,Howard,24.0,Goalkeeper,Right,United States,US,1979-03-06,USA,47,191.0,95.0,2007-01-14,False,Everton_11
+102549,Adam Davies,Adam,Davies,40.0,Goalkeeper,Right,Wales,GB-WLS,1992-07-17,Germany,34,185.0,75.0,2011-07-22,False,Everton_11
+94064,Mason Springthorpe,Mason,Springthorpe,42.0,Goalkeeper,,England,GB-ENG,1994-11-01,England,31,188.0,72.0,2011-02-14,False,Everton_11
+78464,Moses Barnett,Moses,Barnett,,Defender,,England,GB-ENG,1990-12-03,Sierra Leone,35,191.0,83.0,2009-07-01,False,Everton_11
+93264,Eric Dier,Eric,Dier,,Defender,Right,England,GB-ENG,1994-01-15,England,32,188.0,83.0,2011-01-21,True,Everton_11
+9007,Tony Hibbert,Tony,Hibbert,2.0,Defender,,England,GB-ENG,1981-02-20,,45,175.0,71.0,2000-07-01,False,Everton_11
+12745,Leighton Baines,Leighton,Baines,3.0,Defender,Left,England,GB-ENG,1984-12-11,England,41,170.0,74.0,2007-08-07,False,Everton_11
+10594,Joseph Yobo,Joseph,Yobo,4.0,Defender,,Nigeria,NG,1980-09-06,Nigeria,46,188.0,76.0,2002-07-16,False,Everton_11
+10466,John Heitinga,John,Heitinga,5.0,Defender,Right,Netherlands,NL,1983-11-15,Netherlands,42,182.0,72.0,2009-09-01,False,Everton_11
+7645,Phil Jagielka,Phil,Jagielka,6.0,Defender,Right,England,GB-ENG,1982-08-17,England,44,180.0,87.0,2007-07-04,False,Everton_11
+6219,Sylvain Distin,Sylvain,Distin,15.0,Defender,,France,FR,1977-12-16,,48,193.0,87.0,2009-08-27,False,Everton_11
+59949,Séamus Coleman,Séamus,Coleman,23.0,Defender,Right,Ireland,IE,1988-10-11,Republic of Ireland,37,177.0,67.0,2009-02-02,False,Everton_11
+61933,Shane Duffy,Shane,Duffy,34.0,Defender,Right,Ireland,IE,1992-01-01,Northern Ireland,34,193.0,76.0,2008-07-01,False,Everton_11
+80183,Luke Garbutt,Luke,Garbutt,36.0,Defender,,England,GB-ENG,1993-05-21,,33,179.0,73.0,2009-07-01,False,Everton_11
+80178,Jake Bidwell,Jake,Bidwell,41.0,Defender,,England,GB-ENG,1993-03-21,,33,183.0,70.0,2009-07-01,False,Everton_11
+80180,Aristote Nsiala,Aristote,Nsiala,44.0,Defender,,DR Congo,CD,1992-03-25,,34,193.0,83.0,2009-07-01,False,Everton_11
+58803,Femi Orenuga,Kenny Oluwafemi,Orenuga,,Midfielder,,England,GB-ENG,1993-03-18,,33,168.0,61.0,2009-07-01,False,Everton_11
+58603,Araz Abdullayev,Araz,Abdullayev,,Midfielder,Right,Azerbaijan,AZ,1992-04-18,Azerbaijan,34,180.0,68.0,2011-01-07,False,Everton_11
+27707,Darron Gibson,Darron,Gibson,4.0,Midfielder,,Ireland,IE,1987-10-25,,38,183.0,90.0,2012-01-13,False,Everton_11
+88894,Ross Barkley,Ross,Barkley,8.0,Midfielder,Right,England,GB-ENG,1993-12-05,England,32,189.0,76.0,2010-09-01,False,Everton_11
+49384,Jack Rodwell,Jack,Rodwell,8.0,Midfielder,Both,England,GB-ENG,1991-03-11,,35,188.0,70.0,2007-12-19,False,Everton_11
+39202,Royston Drenthe,Royston,Drenthe,10.0,Midfielder,Left,Netherlands,NL,1987-04-08,Netherlands,39,167.0,72.0,2011-08-31,True,Everton_11
+4445,James McFadden,James,McFadden,14.0,Midfielder,,Scotland,GB-SCT,1983-04-14,Scotland,43,178.0,75.0,2011-10-17,False,Everton_11
+3273,Tim Cahill,Tim,Cahill,17.0,Midfielder,Right,Australia,AU,1979-12-06,Australia,46,180.0,64.0,2004-07-23,False,Everton_11
+1821,Phil Neville,Philip,Neville,18.0,Midfielder,,England,GB-ENG,1977-01-21,,49,180.0,69.0,2005-08-04,False,Everton_11
+8378,Leon Osman,Leon,Osman,21.0,Midfielder,,England,GB-ENG,1981-05-17,,45,173.0,67.0,2000-07-01,False,Everton_11
+7525,Steven Pienaar,Steven,Pienaar,22.0,Midfielder,,South Africa,ZA,1982-03-17,South Africa,44,170.0,69.0,2012-02-01,True,Everton_11
+41184,Marouane Fellaini,Marouane,Fellaini,25.0,Midfielder,Right,Belgium,BE,1987-11-22,Belgium,38,194.0,85.0,2008-09-01,False,Everton_11
+80179,Adam Forshaw,Adam,Forshaw,31.0,Midfielder,Right,England,GB-ENG,1991-10-08,England,34,174.0,71.0,2009-07-01,False,Everton_11
+55588,James Wallace,James,Wallace,38.0,Midfielder,,England,GB-ENG,1991-12-19,,34,178.0,72.0,2008-07-01,False,Everton_11
+62419,Nikica Jelavic,Nikica,Jelavic,7.0,Forward,,Croatia,HR,1985-08-27,Bosnia and Herzegovina,41,187.0,84.0,2012-01-31,False,Everton_11
+4396,Louis Saha,Louis,Saha,8.0,Forward,Left,France,FR,1978-08-08,France,48,185.0,69.0,2008-09-01,False,Everton_11
+58778,Denis Stracqualursi,Denis,Stracqualursi,11.0,Forward,Right,Argentina,AR,1987-10-20,Argentina,38,190.0,83.0,2011-08-31,True,Everton_11
+57835,Magaye Gueye,Magaye,Gueye,19.0,Forward,,Senegal,SN,1990-07-06,France,36,179.0,73.0,2010-07-01,False,Everton_11
+60865,Apostolos Vellios,Apostolos,Vellios,27.0,Forward,Right,Greece,GR,1992-01-08,Greece,34,191.0,79.0,2011-01-31,False,Everton_11
+28593,Victor Anichebe,Victor,Anichebe,28.0,Forward,,Nigeria,NG,1988-04-23,,38,191.0,85.0,2005-07-01,False,Everton_11
+83446,João Silva,João Pedro,Pereira Silva,29.0,Forward,,Portugal,PT,1990-05-21,Portugal,36,189.0,80.0,2010-07-01,False,Everton_11
+80181,Conor McAleny,Conor,McAleny,35.0,Forward,,England,GB-ENG,1992-08-12,,34,178.0,78.0,2009-07-01,False,Everton_11
+55586,Jose Baxter,Jose,Baxter,37.0,Forward,,England,GB-ENG,1992-02-07,,34,178.0,81.0,2008-07-01,False,Everton_11
+1827,Mark Schwarzer,Mark,Schwarzer,1.0,Goalkeeper,,Australia,AU,1972-10-06,,53,194.0,95.0,2008-07-01,False,Fulham_54
+15903,David Stockdale,David,Stockdale,13.0,Goalkeeper,,England,GB-ENG,1985-09-20,,40,191.0,84.0,2008-07-01,False,Fulham_54
+101489,Csaba Somogyi,Csaba,Somogyi,22.0,Goalkeeper,,Hungary,HU,1985-04-07,,41,190.0,85.0,2011-07-08,False,Fulham_54
+88734,Neil Etheridge,Neil,Etheridge,38.0,Goalkeeper,,Philippines,PH,1990-02-07,England,36,188.0,90.0,2010-07-01,False,Fulham_54
+9493,Stephen Kelly,Stephen,Kelly,2.0,Defender,,Ireland,IE,1983-09-06,,43,184.0,82.0,2009-06-16,False,Fulham_54
+4098,John Arne Riise,John Arne,Riise,3.0,Defender,Left,Norway,NO,1980-09-24,Norway,45,188.0,77.0,2011-07-13,False,Fulham_54
+16854,Philippe Senderos,Philippe,Senderos,4.0,Defender,Right,Switzerland,CH,1985-02-14,Switzerland,41,190.0,86.0,2010-06-08,False,Fulham_54
+15284,Brede Hangeland,Brede,Hangeland,5.0,Defender,,Norway,NO,1981-06-20,,45,195.0,85.0,2008-01-18,False,Fulham_54
+15968,Chris Baird,Chris,Baird,6.0,Defender,,Northern Ireland,GB-NIR,1982-02-25,,44,185.0,74.0,2007-07-12,False,Fulham_54
+42425,Matthew Briggs,Matthew,Briggs,17.0,Defender,,Guyana,GY,1991-03-06,,35,184.0,76.0,2006-07-01,False,Fulham_54
+1869,Aaron Hughes,Aaron,Hughes,18.0,Defender,,Northern Ireland,GB-NIR,1979-11-08,,46,183.0,71.0,2007-06-27,False,Fulham_54
+6298,Zdenek Grygera,Zdenek,Grygera,26.0,Defender,Right,Czech Republic,CZ,1980-05-14,Czechia,46,185.0,79.0,2011-08-31,False,Fulham_54
+78916,Dan Burn,Dan,Burn,33.0,Defender,Left,England,GB-ENG,1992-05-09,England,34,198.0,87.0,2011-07-01,False,Fulham_54
+50117,Rafik Halliche,Rafik,Halliche,37.0,Defender,Right,Algeria,DZ,1986-09-02,Algeria,40,187.0,77.0,2011-09-20,False,Fulham_54
+77544,Alex Smith,Alex,Smith,40.0,Defender,,England,GB-ENG,1991-10-31,,34,175.0,54.0,2009-09-01,False,Fulham_54
+11735,Steve Sidwell,Steve,Sidwell,7.0,Midfielder,,England,GB-ENG,1982-12-14,,43,178.0,70.0,2011-01-07,False,Fulham_54
+81025,Pajtim Kasami,Pajtim,Kasami,8.0,Midfielder,Left,Switzerland,CH,1992-06-02,North Macedonia,34,188.0,87.0,2011-07-25,False,Fulham_54
+42518,Alexander Kacaniklic,Alexander,Kacaniklic,11.0,Midfielder,,Sweden,SE,1991-08-13,,35,181.0,72.0,2010-08-31,False,Fulham_54
+1812,Danny Murphy,Danny,Murphy,13.0,Midfielder,,England,GB-ENG,1977-03-18,,49,175.0,67.0,2007-08-31,False,Fulham_54
+28342,Marcel Gecov,Marcel,Gecov,15.0,Midfielder,Right,Czech Republic,CZ,1988-01-01,Czechia,38,182.0,73.0,2011-07-20,False,Fulham_54
+1256,Damien Duff,Damien,Duff,16.0,Midfielder,,Ireland,IE,1979-03-02,,47,178.0,60.0,2009-08-18,False,Fulham_54
+37417,Bjørn Helge Riise,Bjørn Helge,Riise,17.0,Midfielder,,Norway,NO,1983-06-21,,43,174.0,70.0,2009-07-22,False,Fulham_54
+4990,Mahamadou Diarra,Mahamadou,Diarra,19.0,Midfielder,Right,Mali,ML,1981-05-18,Mali,45,182.0,80.0,2012-02-27,False,Fulham_54
+10454,Dickson Etuhu,Dickson,Etuhu,20.0,Midfielder,,Nigeria,NG,1982-06-08,,44,188.0,83.0,2008-08-29,False,Fulham_54
+105086,Kerim Frei,Kerim,Frei,21.0,Midfielder,Right,Turkey,TR,1993-11-19,Austria,32,171.0,70.0,2011-07-01,False,Fulham_54
+2559,Simon Davies,Simon,Davies,29.0,Midfielder,,Wales,GB-WLS,1979-10-23,,46,178.0,72.0,2007-01-24,False,Fulham_54
+39104,Mousa Dembélé,Mousa,Dembélé,30.0,Midfielder,Left,Belgium,BE,1987-07-16,Belgium,39,185.0,87.0,2010-08-18,False,Fulham_54
+99022,Tom Donegan,Tom,Donegan,34.0,Midfielder,,England,GB-ENG,1992-09-15,,33,179.0,69.0,2011-07-01,False,Fulham_54
+103697,Ryan Williams,Ryan,Williams,39.0,Midfielder,,Australia,AU,1993-10-28,,32,173.0,76.0,2012-01-31,False,Fulham_54
+86177,Lauri Dalla Valle,Lauri,Dalla Valle,,Forward,,Finland,FI,1991-09-14,,34,180.0,73.0,2010-08-31,False,Fulham_54
+108238,Richard Peniket,Richard,Peniket,,Forward,,England,GB-ENG,1993-03-04,,33,189.0,85.0,2008-07-01,False,Fulham_54
+39439,Pavel Pogrebnyak,Pavel,Pogrebnyak,7.0,Forward,Left,Russia,RU,1983-11-08,Russia,42,188.0,91.0,2012-01-31,False,Fulham_54
+1195,Andrew Johnson,Andrew,Johnson,8.0,Forward,,England,GB-ENG,1981-02-10,,45,175.0,64.0,2008-08-07,False,Fulham_54
+46581,Orlando Sá,Orlando Carlos,Braga de Sá,9.0,Forward,Right,Portugal,PT,1988-05-26,,38,188.0,88.0,2011-08-31,False,Fulham_54
+37084,Bryan Ruiz,Bryan,Ruiz,10.0,Forward,Left,Costa Rica,CR,1985-08-18,Costa Rica,41,187.0,81.0,2011-08-31,False,Fulham_54
+20226,Clint Dempsey,Clint,Dempsey,23.0,Forward,Right,United States,US,1983-03-09,USA,43,186.0,78.0,2007-01-10,False,Fulham_54
+107853,Marcello Trotta,Marcello,Trotta,29.0,Forward,Left,Italy,IT,1992-09-29,Italy,33,188.0,85.0,2011-07-01,False,Fulham_54
+102046,Muamer Tankovic,Muamer,Tankovic,43.0,Forward,Right,Sweden,SE,1995-02-22,Sweden,31,179.0,74.0,2011-09-01,False,Fulham_54
+9631,Bradley Jones,Bradley,Jones,1.0,Goalkeeper,Left,Australia,AU,1982-03-19,Australia,44,194.0,76.0,2010-07-16,False,Liverpool_14
+8432,Pepe Reina,Pepe,Reina,25.0,Goalkeeper,Right,Spain,ES,1982-08-31,Spain,44,188.0,92.0,2005-07-04,False,Liverpool_14
+26756,Doni,Donieber Alexander,Marangon,32.0,Goalkeeper,,Brazil,BR,1979-10-22,Brazil,46,194.0,91.0,2011-07-15,False,Liverpool_14
+46506,Péter Gulácsi,Péter,Gulácsi,42.0,Goalkeeper,Right,Hungary,HU,1990-05-06,Hungary,36,191.0,86.0,2008-07-01,False,Liverpool_14
+9047,Glen Johnson,Glen,Johnson,2.0,Defender,,England,GB-ENG,1984-08-23,England,42,182.0,78.0,2009-06-22,False,Liverpool_14
+26725,José Enrique,Jose,Enrique Sanchez Diaz,3.0,Defender,,Spain,ES,1986-01-23,Spain,40,184.0,76.0,2011-08-12,False,Liverpool_14
+21094,Daniel Agger,Daniel,Agger,5.0,Defender,,Denmark,DK,1984-12-12,,41,188.0,79.0,2006-01-12,False,Liverpool_14
+3665,Fábio Aurélio,Fábio,Aurélio Rodrigues,6.0,Defender,,Brazil,BR,1979-09-24,,46,178.0,75.0,2006-07-05,False,Liverpool_14
+78108,Sebastián Coates,Sebastián,Coates,16.0,Defender,Right,Uruguay,UY,1990-10-07,Uruguay,35,196.0,94.0,2011-08-31,False,Liverpool_14
+60490,Danny Wilson,Danny,Wilson,22.0,Defender,Left,Scotland,GB-SCT,1991-12-27,Scotland,34,187.0,79.0,2010-07-21,False,Liverpool_14
+1809,Jamie Carragher,Jamie,Carragher,23.0,Defender,,England,GB-ENG,1978-01-28,,48,185.0,76.0,1994-08-01,False,Liverpool_14
+58786,Martin Kelly,Martin,Kelly,34.0,Defender,Right,England,GB-ENG,1990-04-27,,36,191.0,77.0,2008-11-25,False,Liverpool_14
+26793,Martin Skrtel,Martin,Skrtel,37.0,Defender,Right,Slovakia,SK,1984-12-15,Slovakia,41,191.0,81.0,2008-01-11,False,Liverpool_14
+91979,Jon Flanagan,Jon,Flanagan,38.0,Defender,Right,England,GB-ENG,1993-01-01,England,33,181.0,79.0,2010-07-01,False,Liverpool_14
+89088,Andre Wisdom,Andre,Wisdom,47.0,Defender,Right,England,GB-ENG,1993-05-09,England,33,186.0,78.0,2010-07-01,False,Liverpool_14
+83427,Jack Robinson,Jack,Robinson,49.0,Defender,Left,England,GB-ENG,1993-09-01,England,33,180.0,67.0,2009-07-01,False,Liverpool_14
+111981,Toni Silva,Toni,Brito Silva Sá,,Midfielder,Left,Guinea-Bissau,GW,1993-09-15,Guinea-Bissau,32,182.0,74.0,2012-02-01,False,Liverpool_14
+1814,Steven Gerrard,Steven,Gerrard,8.0,Midfielder,,England,GB-ENG,1980-05-30,England,46,185.0,82.0,1998-08-01,False,Liverpool_14
+2060,Joe Cole,Joe,Cole,10.0,Midfielder,,England,GB-ENG,1981-11-08,,44,175.0,63.0,2010-07-19,False,Liverpool_14
+13308,Maxi Rodríguez,Maximiliano,Rodríguez,11.0,Midfielder,Right,Argentina,AR,1981-01-02,Argentina,45,180.0,75.0,2010-01-13,False,Liverpool_14
+56979,Jordan Henderson,Jordan,Henderson,14.0,Midfielder,Right,England,GB-ENG,1990-06-17,England,36,182.0,78.0,2011-06-09,False,Liverpool_14
+18372,Alberto Aquilani,Alberto,Aquilani,18.0,Midfielder,Right,Italy,IT,1984-07-07,Italy,42,185.0,81.0,2009-08-07,False,Liverpool_14
+4719,Dirk Kuijt,Dirk,Kuijt,18.0,Midfielder,,Netherlands,NL,1980-07-22,Netherlands,46,184.0,77.0,2006-08-18,False,Liverpool_14
+12002,Stewart Downing,Stewart,Downing,19.0,Midfielder,,England,GB-ENG,1984-07-22,,42,180.0,64.0,2011-07-15,False,Liverpool_14
+55548,Jay Spearing,Jay,Spearing,20.0,Midfielder,,England,GB-ENG,1988-11-25,,37,171.0,71.0,2008-07-01,False,Liverpool_14
+43191,Lucas Leiva,Lucas,Pezzini Leiva,21.0,Midfielder,Right,Brazil,BR,1987-01-09,Brazil,39,179.0,74.0,2007-07-01,False,Liverpool_14
+20208,Charlie Adam,Charlie,Adam,26.0,Midfielder,,Scotland,GB-SCT,1985-12-10,,40,185.0,83.0,2011-07-07,False,Liverpool_14
+103953,Suso,Jesús Joaquín,Fernández Sáenz de la Torre,30.0,Midfielder,Left,Spain,ES,1993-11-19,Spain,32,177.0,70.0,2011-08-10,False,Liverpool_14
+50232,Jonjo Shelvey,Jonjo,Shelvey,33.0,Midfielder,Right,England,GB-ENG,1992-02-27,,34,184.0,80.0,2010-05-10,False,Liverpool_14
+94147,Conor Coady,Conor,Coady,35.0,Midfielder,Right,England,GB-ENG,1993-02-25,England,33,185.0,80.0,2010-07-01,False,Liverpool_14
+44562,David Amoo,David,Amoo,46.0,Midfielder,,England,GB-ENG,1991-04-13,England,35,178.0,77.0,2007-07-11,False,Liverpool_14
+109363,João Teixeira,João Carlos,Vilaça Teixeira,53.0,Midfielder,Right,Portugal,PT,1993-01-18,Portugal,33,167.0,64.0,2012-02-01,False,Liverpool_14
+105696,Villyan Bijev,Villyan,Bijev,,Forward,,Bulgaria,BG,1993-01-03,Bulgaria,33,183.0,75.0,2011-07-01,False,Liverpool_14
+39336,Luis Suárez,Luis,Suárez,7.0,Forward,Right,Uruguay,UY,1987-01-24,Uruguay,39,182.0,86.0,2011-01-31,False,Liverpool_14
+40142,Andy Carroll,Andy,Carroll,9.0,Forward,Left,England,GB-ENG,1989-01-06,England,37,193.0,79.0,2011-01-31,False,Liverpool_14
+43016,Dani Pacheco,Daniel,Pacheco Lobato,12.0,Forward,Right,Spain,ES,1991-01-05,Spain,35,170.0,70.0,2007-07-01,False,Liverpool_14
+103955,Raheem Sterling,Raheem,Sterling,31.0,Forward,Both,England,GB-ENG,1994-12-08,Jamaica,31,172.0,69.0,2011-06-01,False,Liverpool_14
+59948,Nathan Eccleston,Nathan,Eccleston,36.0,Forward,,England,GB-ENG,1990-12-30,England,35,177.0,65.0,2008-07-01,False,Liverpool_14
+1231,Craig Bellamy,Craig,Bellamy,39.0,Forward,,Wales,GB-WLS,1979-07-13,,47,175.0,68.0,2011-08-31,False,Liverpool_14
+3201,Stuart Taylor,Stuart,Taylor,12.0,Goalkeeper,,England,GB-ENG,1980-11-28,,45,198.0,85.0,2009-06-23,False,Man_City_43
+15749,Joe Hart,Joe,Hart,13.0,Goalkeeper,Right,England,GB-ENG,1987-04-19,England,39,196.0,91.0,2006-07-01,False,Man_City_43
+56827,Costel Pantilimon,Costel,Pantilimon,30.0,Goalkeeper,Right,Romania,RO,1987-02-01,Romania,39,203.0,90.0,2012-01-11,False,Man_City_43
+43269,Gunnar Nielsen,Gunnar,Nielsen,37.0,Goalkeeper,Right,Faroe Islands,FO,1986-10-07,,39,191.0,85.0,2009-01-01,False,Man_City_43
+102052,Eirik Holmen Johansen,Eirik,Holmen Johansen,63.0,Goalkeeper,,Norway,NO,1992-07-12,,34,201.0,102.0,2011-07-01,False,Man_City_43
+20492,Micah Richards,Micah,Richards,2.0,Defender,,England,GB-ENG,1988-06-24,,38,180.0,83.0,2005-07-01,False,Man_City_43
+1940,Wayne Bridge,Wayne,Bridge,3.0,Defender,,England,GB-ENG,1980-08-05,,46,178.0,69.0,2009-01-04,False,Man_City_43
+17476,Vincent Kompany,Vincent,Kompany,4.0,Defender,Right,Belgium,BE,1986-04-10,Belgium,40,193.0,85.0,2008-08-22,False,Man_City_43
+20658,Pablo Zabaleta,Pablo,Zabaleta,5.0,Defender,Right,Argentina,AR,1985-01-16,Argentina,41,176.0,74.0,2008-08-31,False,Man_City_43
+7551,Joleon Lescott,Joleon,Lescott,6.0,Defender,,England,GB-ENG,1982-08-16,England,44,190.0,89.0,2009-08-24,False,Man_City_43
+42593,Aleksandar Kolarov,Aleksandar,Kolarov,11.0,Defender,Left,Serbia,RS,1985-11-10,Yugoslavia,40,187.0,81.0,2010-07-24,False,Man_City_43
+65807,Stefan Savic,Stefan,Savic,15.0,Defender,Right,Montenegro,ME,1991-01-08,Montenegro,35,187.0,81.0,2011-07-06,False,Man_City_43
+103040,Karim Rekik,Karim,Rekik,19.0,Defender,Left,Netherlands,NL,1994-12-02,Netherlands,31,186.0,84.0,2011-07-01,False,Man_City_43
+17336,Gaël Clichy,Gaël,Clichy,22.0,Defender,Left,France,FR,1985-07-26,France,41,176.0,65.0,2011-07-04,False,Man_City_43
+12450,Kolo Touré,Kolo,Touré,28.0,Defender,,Cote d’Ivoire,CI,1981-03-19,Côte d'Ivoire,45,183.0,74.0,2009-07-29,False,Man_City_43
+80792,Greg Cunningham,Greg,Cunningham,33.0,Defender,Left,Ireland,IE,1991-01-31,,35,183.0,70.0,2010-01-22,False,Man_City_43
+80235,Dedryck Boyata,Dedryck,Boyata,38.0,Defender,Right,Belgium,BE,1990-11-28,Belgium,35,188.0,84.0,2009-07-01,False,Man_City_43
+51927,Ben Mee,Ben,Mee,41.0,Defender,Left,England,GB-ENG,1989-09-21,,36,180.0,74.0,2009-07-01,False,Man_City_43
+56006,Ryan McGivern,Ryan,McGivern,48.0,Defender,Left,Northern Ireland,GB-NIR,1990-01-08,Northern Ireland,36,178.0,73.0,2007-07-01,False,Man_City_43
+104531,Courtney Meppen-Walter,Courtney,Meppen-Walter,56.0,Defender,,England,GB-ENG,1994-08-02,,32,184.0,77.0,2011-07-01,False,Man_City_43
+94685,Reece Wabara,Reece,Wabara,57.0,Defender,,England,GB-ENG,1991-12-28,,34,182.0,79.0,2010-07-01,False,Man_City_43
+104533,Ellis Plummer,Ellis,Plummer,74.0,Defender,,England,GB-ENG,1994-09-02,,32,,,2011-07-01,False,Man_City_43
+104537,Jeremy Helan,Jeremy,Helan,,Midfielder,,France,FR,1992-05-09,,34,181.0,76.0,2011-07-01,False,Man_City_43
+15157,James Milner,James,Milner,7.0,Midfielder,Right,England,GB-ENG,1986-01-04,England,40,175.0,70.0,2010-08-18,False,Man_City_43
+7459,David Pizarro,David,Pizarro,8.0,Midfielder,Right,Chile,CL,1979-09-11,Chile,46,170.0,65.0,2012-01-31,True,Man_City_43
+28554,Samir Nasri,Samir,Nasri,11.0,Midfielder,Both,France,FR,1987-06-26,,39,175.0,75.0,2011-08-24,False,Man_City_43
+19959,Adam Johnson,Adam,Johnson,11.0,Midfielder,,England,GB-ENG,1987-07-14,,39,175.0,63.0,2010-02-01,False,Man_City_43
+1632,Gareth Barry,Gareth,Barry,18.0,Midfielder,,England,GB-ENG,1981-02-23,,45,185.0,87.0,2009-06-02,False,Man_City_43
+5043,Owen Hargreaves,Owen,Hargreaves,20.0,Midfielder,Both,England,GB-ENG,1981-01-20,Canada,45,180.0,74.0,2011-08-31,False,Man_City_43
+20664,David Silva,David,Silva,21.0,Midfielder,Left,Spain,ES,1986-01-08,Spain,40,170.0,67.0,2010-07-01,False,Man_City_43
+95545,Mohammed Abu,Mohammed,Abu,31.0,Midfielder,Left,Ghana,GH,1991-11-14,Ghana,34,170.0,68.0,2010-08-31,False,Man_City_43
+78219,Gai Assulin,Gai,Assulin,31.0,Midfielder,,Israel,IL,1991-04-09,Israel,35,177.0,76.0,2010-12-14,False,Man_City_43
+15076,Nigel de Jong,Nigel,de Jong,34.0,Midfielder,Right,Netherlands,NL,1984-11-30,Netherlands,41,174.0,72.0,2009-01-21,False,Man_City_43
+89572,Denis Suárez,Denis,Suárez,36.0,Midfielder,Right,Spain,ES,1994-01-06,Spain,32,176.0,69.0,2011-07-01,False,Man_City_43
+59306,Vladimír Weiss,Vladimír,Weiss,40.0,Midfielder,Right,Slovakia,SK,1989-11-30,Slovakia,36,173.0,71.0,2009-01-16,False,Man_City_43
+14664,Yaya Touré,Yaya,Touré,42.0,Midfielder,Right,Cote d’Ivoire,CI,1983-05-13,Côte d'Ivoire,43,188.0,90.0,2010-07-02,False,Man_City_43
+39888,Michael Johnson,Michael,Johnson,46.0,Midfielder,,England,GB-ENG,1988-02-24,,38,183.0,80.0,2006-08-01,False,Man_City_43
+80506,Abdisalam Abdulkadir Ibrahim,Abdisalam Abdulkadir,Ibrahim,50.0,Midfielder,,Norway,NO,1991-05-01,Somalia,35,185.0,71.0,2009-07-01,False,Man_City_43
+102053,Andrea Mancini,Andrea,Mancini,52.0,Midfielder,,Italy,IT,1992-08-13,,34,179.0,71.0,2011-07-15,False,Man_City_43
+109006,James Horsfield,James,Horsfield,61.0,Midfielder,,England,GB-ENG,1995-11-30,,30,178.0,70.0,2011-07-01,False,Man_City_43
+104538,Goku Román,Goku,Román,61.0,Midfielder,,Spain,ES,1993-05-18,Spain,33,175.0,65.0,2011-07-30,False,Man_City_43
+93666,Abdul Razak,Abdul,Razak,62.0,Midfielder,Right,Cote d’Ivoire,CI,1992-11-11,Côte d'Ivoire,33,180.0,80.0,2011-01-31,False,Man_City_43
+42544,Edin Dzeko,Edin,Dzeko,,Forward,Both,Bosnia & Herzegovina,BA,1986-03-17,Bosnia and Herzegovina,40,193.0,80.0,2011-01-07,False,Man_City_43
+17500,Emmanuel Adebayor,Emmanuel,Adebayor,9.0,Forward,Right,Togo,TG,1984-02-26,Togo,42,191.0,82.0,2009-07-18,False,Man_City_43
+37572,Sergio Agüero,Sergio,Agüero,10.0,Forward,Right,Argentina,AR,1988-06-02,Argentina,38,173.0,70.0,2011-07-27,False,Man_City_43
+5053,Roque Santa Cruz,Roque,Santa Cruz,14.0,Forward,Both,Paraguay,PY,1981-08-16,Paraguay,45,191.0,93.0,2009-06-22,False,Man_City_43
+20312,Carlos Tevez,Carlos,Tevez,32.0,Forward,Right,Argentina,AR,1984-02-05,Argentina,42,173.0,75.0,2009-07-14,False,Man_City_43
+77796,Alex Nimely,Alex,Tchuimeni-Nimely,43.0,Forward,Right,England,GB-ENG,1991-05-11,Liberia,35,180.0,74.0,2009-07-01,False,Man_City_43
+42493,Mario Balotelli,Mario,Balotelli,45.0,Forward,Right,Italy,IT,1990-08-12,Italy,36,189.0,88.0,2010-08-17,False,Man_City_43
+72799,Luca Scapuzzi,Luca,Scapuzzi,49.0,Forward,Right,Italy,IT,1991-04-15,Italy,35,182.0,75.0,2011-07-28,False,Man_City_43
+82970,John Guidetti,John,Guidetti,60.0,Forward,Right,Sweden,SE,1992-04-15,Sweden,34,185.0,79.0,2010-09-21,False,Man_City_43
+51940,David de Gea,David,de Gea,1.0,Goalkeeper,Right,Spain,ES,1990-11-07,Spain,35,192.0,76.0,2011-07-01,False,Man_Utd_1
+39725,Anders Lindegaard,Anders,Lindegaard,13.0,Goalkeeper,,Denmark,DK,1984-04-13,,42,193.0,80.0,2011-01-01,False,Man_Utd_1
+10135,Tomasz Kuszczak,Tomasz,Kuszczak,29.0,Goalkeeper,,Poland,PL,1982-03-20,,44,191.0,84.0,2007-07-02,False,Man_Utd_1
+101982,Sam Johnstone,Sam,Johnstone,32.0,Goalkeeper,Right,England,GB-ENG,1993-03-25,,33,193.0,85.0,2011-07-01,False,Man_Utd_1
+51922,Ben Amos,Ben,Amos,40.0,Goalkeeper,,England,GB-ENG,1990-04-10,,36,180.0,70.0,2008-07-01,False,Man_Utd_1
+89395,Reece Brown,Reece,Brown,,Defender,,England,GB-ENG,1991-11-01,,34,188.0,83.0,2010-07-01,False,Man_Utd_1
+54772,Rafael,Rafael,Pereira da Silva,2.0,Defender,Right,Brazil,BR,1990-07-09,Brazil,36,173.0,73.0,2008-07-01,False,Man_Utd_1
+14075,Patrice Evra,Patrice,Evra,3.0,Defender,,France,FR,1981-05-15,Senegal,45,174.0,75.0,2006-01-10,False,Man_Utd_1
+76359,Phil Jones,Phil,Jones,4.0,Defender,Right,England,GB-ENG,1992-02-21,England,34,180.0,71.0,2011-06-13,False,Man_Utd_1
+2034,Rio Ferdinand,Rio,Ferdinand,5.0,Defender,,England,GB-ENG,1978-11-07,,47,189.0,82.0,2002-07-22,False,Man_Utd_1
+37642,Jonny Evans,Jonny,Evans,6.0,Defender,Both,Northern Ireland,GB-NIR,1988-01-03,Northern Ireland,38,188.0,77.0,2006-07-01,False,Man_Utd_1
+55909,Chris Smalling,Chris,Smalling,12.0,Defender,Right,England,GB-ENG,1989-11-22,England,36,194.0,81.0,2010-07-01,False,Man_Utd_1
+14965,Nemanja Vidic,Nemanja,Vidic,15.0,Defender,,Serbia,RS,1981-10-21,Yugoslavia,44,189.0,84.0,2006-01-04,False,Man_Utd_1
+18892,Ashley Young,Ashley,Young,18.0,Defender,Both,England,GB-ENG,1985-07-09,England,41,175.0,65.0,2011-06-23,False,Man_Utd_1
+54771,Fábio,Fábio,Pereira da Silva,22.0,Defender,Both,Brazil,BR,1990-07-09,,36,172.0,66.0,2008-07-01,False,Man_Utd_1
+20695,Antonio Valencia,Antonio,Valencia,25.0,Defender,Right,Ecuador,EC,1985-08-04,Ecuador,41,180.0,83.0,2009-07-01,False,Man_Utd_1
+46695,Ritchie De Laet,Ritchie,De Laet,30.0,Defender,Right,Belgium,BE,1988-11-28,Belgium,37,186.0,77.0,2009-01-08,False,Man_Utd_1
+89428,Scott Wootton,Scott,Wootton,31.0,Defender,,England,GB-ENG,1991-09-12,,34,188.0,87.0,2010-07-01,False,Man_Utd_1
+58747,Marnick Vermijl,Marnick,Vermijl,36.0,Defender,,Belgium,BE,1992-01-13,Belgium,34,179.0,75.0,2011-10-01,False,Man_Utd_1
+106611,Michael Keane,Michael,Keane,38.0,Defender,Right,England,GB-ENG,1993-01-11,England,33,191.0,82.0,2011-07-01,False,Man_Utd_1
+106612,Tom Thorpe,Tom,Thorpe,39.0,Defender,,England,GB-ENG,1993-01-13,,33,185.0,89.0,2011-07-01,False,Man_Utd_1
+79933,Oliver Gill,Oliver,Gill,45.0,Defender,,England,GB-ENG,1990-09-15,,35,186.0,75.0,2009-12-07,False,Man_Utd_1
+89087,Frédéric Veseli,Frédéric,Veseli,49.0,Defender,Right,Albania,AL,1992-11-20,Switzerland,33,183.0,80.0,2012-01-31,False,Man_Utd_1
+106603,Ezekiel Fryers,Ezekiel,Fryers,51.0,Defender,,England,GB-ENG,1992-09-09,,33,185.0,75.0,2011-07-01,False,Man_Utd_1
+3,Ryan Giggs,Ryan,Giggs,11.0,Midfielder,,Wales,GB-WLS,1973-11-29,,52,180.0,68.0,1990-07-01,False,Man_Utd_1
+12882,Park Ji-Sung,Ji-Sung,Park,13.0,Midfielder,,South Korea,KR,1981-02-25,,45,175.0,72.0,2005-07-05,False,Man_Utd_1
+109322,Jesse Lingard,Jesse,Lingard,14.0,Midfielder,Right,England,GB-ENG,1992-12-15,England,33,175.0,62.0,2011-07-01,False,Man_Utd_1
+2404,Michael Carrick,Michael,Carrick,16.0,Midfielder,,England,GB-ENG,1981-07-28,England,45,188.0,74.0,2006-07-31,False,Man_Utd_1
+38530,Nani,Luís Carlos,Almeida da Cunha,17.0,Midfielder,Both,Portugal,PT,1986-11-17,Cabo Verde,39,177.0,72.0,2007-07-02,False,Man_Utd_1
+363,Paul Scholes,Paul,Scholes,18.0,Midfielder,,England,GB-ENG,1974-11-16,,51,168.0,70.0,1993-01-29,False,Man_Utd_1
+43250,Tom Cleverley,Tom,Cleverley,23.0,Midfielder,Right,England,GB-ENG,1989-08-12,England,37,175.0,67.0,2007-07-01,False,Man_Utd_1
+14295,Darren Fletcher,Darren,Fletcher,24.0,Midfielder,,Scotland,GB-SCT,1984-02-01,,42,183.0,83.0,2000-07-01,False,Man_Utd_1
+27258,Anderson,Anderson Luis,de Abreu Oliveira,28.0,Midfielder,Left,Brazil,BR,1988-04-13,Brazil,38,176.0,69.0,2007-07-01,False,Man_Utd_1
+106610,Larnell Cole,Larnell,Cole,34.0,Midfielder,,England,GB-ENG,1993-03-09,,33,168.0,63.0,2011-07-01,False,Man_Utd_1
+90517,Robert Brady,Robert,Brady,37.0,Midfielder,Left,Ireland,IE,1992-01-14,Republic of Ireland,34,176.0,71.0,2010-10-25,False,Man_Utd_1
+74208,Paul Pogba,Paul,Pogba,42.0,Midfielder,Both,France,FR,1993-03-15,France,33,191.0,84.0,2009-08-01,False,Man_Utd_1
+51638,Davide Petrucci,Davide,Petrucci,43.0,Midfielder,Both,Italy,IT,1991-10-05,Italy,34,189.0,88.0,2008-07-04,False,Man_Utd_1
+61604,Matty James,Matty,James,43.0,Midfielder,Right,England,GB-ENG,1991-07-22,,35,181.0,86.0,2008-07-01,False,Man_Utd_1
+94217,Ryan Tunnicliffe,Ryan,Tunnicliffe,46.0,Midfielder,,England,GB-ENG,1992-12-30,,33,183.0,80.0,2009-07-01,False,Man_Utd_1
+79934,Oliver Norwood,Oliver,Norwood,47.0,Midfielder,Right,Northern Ireland,GB-NIR,1991-04-12,,35,180.0,75.0,2009-07-01,False,Man_Utd_1
+1795,Michael Owen,Michael,Owen,7.0,Forward,,England,GB-ENG,1979-12-14,,46,173.0,70.0,2009-07-03,False,Man_Utd_1
+8595,Dimitar Berbatov,Dimitar,Berbatov,9.0,Forward,,Bulgaria,BG,1981-01-30,,45,188.0,79.0,2008-09-01,False,Man_Utd_1
+13017,Wayne Rooney,Wayne,Rooney,10.0,Forward,,England,GB-ENG,1985-10-24,England,40,176.0,83.0,2004-08-31,False,Man_Utd_1
+43020,Chicharito,Javier,Hernández Balcázar,14.0,Forward,Right,Mexico,MX,1988-06-01,Mexico,38,175.0,73.0,2010-07-01,False,Man_Utd_1
+50175,Danny Welbeck,Danny,Welbeck,19.0,Forward,Right,England,GB-ENG,1990-11-26,England,35,185.0,73.0,2007-07-01,False,Man_Utd_1
+59970,Federico Macheda,Federico,Macheda,27.0,Forward,Right,Italy,IT,1991-08-22,Italy,35,185.0,77.0,2007-09-01,False,Man_Utd_1
+84374,Bebé,Tiago Manuel,Dias Correia,33.0,Forward,Right,Cape Verde,CV,1990-07-12,Portugal,36,190.0,83.0,2010-08-17,False,Man_Utd_1
+78007,Joshua King,Joshua,King,41.0,Forward,Right,Norway,NO,1992-01-15,Norway,34,180.0,74.0,2009-07-01,False,Man_Utd_1
+91126,Will Keane,Will,Keane,48.0,Forward,Right,Ireland,IE,1993-01-11,England,33,188.0,78.0,2010-07-01,False,Man_Utd_1
+20480,Tim Krul,Tim,Krul,,Goalkeeper,Left,Netherlands,NL,1988-04-03,Netherlands,38,188.0,84.0,2006-06-01,False,Newcastle_4
+40383,Fraser Forster,Fraser,Forster,21.0,Goalkeeper,Right,England,GB-ENG,1988-03-17,England,38,201.0,93.0,2006-08-01,False,Newcastle_4
+19838,Robert Elliot,Robert,Elliot,21.0,Goalkeeper,Right,Ireland,IE,1986-04-30,,40,190.0,94.0,2011-08-31,False,Newcastle_4
+1881,Steve Harper,Steve,Harper,37.0,Goalkeeper,,England,GB-ENG,1975-03-14,,51,185.0,83.0,1993-07-05,False,Newcastle_4
+123141,Michael Hoganson,Michael,Hoganson,,Defender,,England,GB-ENG,1993-12-03,,32,180.0,68.0,2011-07-01,False,Newcastle_4
+7933,Fabricio Coloccini,Fabricio,Coloccini,2.0,Defender,Right,Argentina,AR,1982-01-22,Argentina,44,183.0,63.0,2008-08-15,False,Newcastle_4
+55604,Davide Santon,Davide,Santon,3.0,Defender,Right,Italy,IT,1991-01-02,Italy,35,187.0,77.0,2011-08-30,False,Newcastle_4
+106618,Paul Dummett,Paul,Dummett,3.0,Defender,Left,Wales,GB-WLS,1991-09-26,,34,183.0,82.0,2011-07-01,False,Newcastle_4
+14775,Ryan Taylor,Ryan,Taylor,4.0,Defender,,England,GB-ENG,1984-08-19,,42,173.0,75.0,2009-02-02,False,Newcastle_4
+40725,Danny Simpson,Danny,Simpson,5.0,Defender,,England,GB-ENG,1987-01-04,,39,176.0,80.0,2010-01-20,False,Newcastle_4
+11378,Mike Williamson,Mike,Williamson,6.0,Defender,,England,GB-ENG,1983-11-08,,42,191.0,84.0,2010-01-27,False,Newcastle_4
+18846,James Perch,James,Perch,14.0,Defender,,England,GB-ENG,1985-09-28,,40,180.0,72.0,2010-07-05,False,Newcastle_4
+17974,Steven Taylor,Steven,Taylor,27.0,Defender,Right,England,GB-ENG,1986-01-23,,40,188.0,91.0,2002-07-01,False,Newcastle_4
+61944,Shane Ferguson,Shane,Ferguson,34.0,Defender,Left,Northern Ireland,GB-NIR,1991-07-12,Northern Ireland,35,178.0,73.0,2009-07-01,False,Newcastle_4
+77816,James Tavernier,James,Tavernier,34.0,Defender,Right,England,GB-ENG,1991-10-31,England,34,182.0,75.0,2009-07-01,False,Newcastle_4
+49697,Tamás Kádár,Tamás,Kádár,45.0,Defender,,Hungary,HU,1990-03-14,,36,188.0,79.0,2008-01-21,False,Newcastle_4
+149278,Marcus Maddison,Marcus,Maddison,,Midfielder,,England,GB-ENG,1993-09-26,England,32,180.0,71.0,2009-07-01,False,Newcastle_4
+27341,Yohan Cabaye,Yohan,Cabaye,4.0,Midfielder,,France,FR,1986-01-14,France,40,174.0,71.0,2011-06-11,False,Newcastle_4
+37639,Danny Guthrie,Danny,Guthrie,8.0,Midfielder,Right,England,GB-ENG,1987-04-18,England,39,176.0,72.0,2008-07-11,False,Newcastle_4
+38429,Gabriel Obertan,Gabriel,Obertan,14.0,Midfielder,Right,France,FR,1989-02-26,France,37,186.0,79.0,2011-08-09,False,Newcastle_4
+40387,Dan Gosling,Dan,Gosling,15.0,Midfielder,Right,England,GB-ENG,1990-02-01,,36,183.0,79.0,2010-07-22,False,Newcastle_4
+999,Alan Smith,Alan,Smith,17.0,Midfielder,,England,GB-ENG,1980-10-28,,45,178.0,78.0,2007-08-03,False,Newcastle_4
+21060,Jonás Gutiérrez,Jonás,Gutiérrez,18.0,Midfielder,Right,Argentina,AR,1983-07-05,Argentina,43,184.0,73.0,2008-07-02,False,Newcastle_4
+59304,Haris Vuckic,Haris,Vuckic,23.0,Midfielder,Both,Slovenia,SI,1992-08-21,Slovenia,34,186.0,78.0,2009-01-16,False,Newcastle_4
+28301,Cheick Tioté,Cheick,Tiote,24.0,Midfielder,,Cote d’Ivoire,CI,1986-06-21,Côte d'Ivoire,40,175.0,76.0,2010-08-27,False,Newcastle_4
+18753,Hatem Ben Arfa,Hatem,Ben Arfa,26.0,Midfielder,Left,France,FR,1987-03-07,France,39,178.0,65.0,2011-01-08,False,Newcastle_4
+98746,Mehdi Abeid,Mehdi,Abeid,30.0,Midfielder,Right,Algeria,DZ,1992-08-06,France,34,181.0,81.0,2011-07-01,False,Newcastle_4
+37939,Sylvain Marveaux,Sylvain,Marveaux,31.0,Midfielder,,France,FR,1986-04-15,,40,172.0,69.0,2011-06-18,False,Newcastle_4
+97612,Sammy Ameobi,Sammy,Ameobi,34.0,Midfielder,,England,GB-ENG,1992-05-01,,34,190.0,66.0,2010-07-01,False,Newcastle_4
+59787,Bradden Inman,Bradden,Inman,38.0,Midfielder,,Australia,AU,1991-12-10,Australia,34,185.0,79.0,2009-01-27,False,Newcastle_4
+93625,Michael Richardson,Michael,Richardson,40.0,Midfielder,,England,GB-ENG,1992-03-17,,34,186.0,71.0,2010-07-01,False,Newcastle_4
+92813,Phil Airey,Phil,Airey,,Forward,,England,GB-ENG,1991-11-14,,34,181.0,66.0,2010-07-01,False,Newcastle_4
+118096,Daniel Taylor,Daniel,Taylor,,Forward,,England,GB-ENG,1993-03-17,,33,183.0,81.0,2011-07-01,False,Newcastle_4
+112979,Sammy Adjei,Sammy,Adjei,,Forward,,Ghana,GH,1992-01-18,,34,186.0,75.0,2011-07-01,False,Newcastle_4
+148642,JJ Hooper,Jonathan,Hooper,,Forward,,England,GB-ENG,1993-10-09,England,32,185.0,82.0,2010-07-01,False,Newcastle_4
+42758,Papiss Cissé,Papiss,Cissé,9.0,Forward,Right,Senegal,SN,1985-06-03,Senegal,41,183.0,73.0,2012-01-17,False,Newcastle_4
+4454,Peter Løvenkrands,Peter,Lovenkrands,11.0,Forward,,Denmark,DK,1980-01-29,,46,183.0,63.0,2009-01-23,False,Newcastle_4
+47412,Demba Ba,Demba,Ba,19.0,Forward,Right,Senegal,SN,1985-05-25,France,41,189.0,90.0,2011-06-17,False,Newcastle_4
+16005,Leon Best,Leon,Best,20.0,Forward,,Ireland,IE,1986-09-19,,39,185.0,76.0,2010-02-01,False,Newcastle_4
+6240,Shola Ameobi,Foluwashola,Ameobi,23.0,Forward,Right,Nigeria,NG,1981-10-12,Nigeria,44,190.0,92.0,2000-07-01,False,Newcastle_4
+56239,Nile Ranger,Nile,Ranger,30.0,Forward,,England,GB-ENG,1991-04-11,,35,187.0,78.0,2008-08-07,False,Newcastle_4
+20085,Xisco,Francisco,Jiménez Tejada,32.0,Forward,Right,Spain,ES,1986-06-26,Spain,40,190.0,84.0,2008-09-01,False,Newcastle_4
+54402,Ryan Donaldson,Ryan,Donaldson,32.0,Forward,,England,GB-ENG,1991-05-01,,35,183.0,94.0,2008-07-01,False,Newcastle_4
+50264,Declan Rudd,Declan,Rudd,,Goalkeeper,,England,GB-ENG,1991-01-16,,35,191.0,81.0,2008-07-01,False,Norwich_45
+19236,John Ruddy,John,Ruddy,1.0,Goalkeeper,Right,England,GB-ENG,1986-10-24,England,39,192.0,96.0,2010-07-05,False,Norwich_45
+79852,Jed Steer,Jed,Steer,31.0,Goalkeeper,Left,England,GB-ENG,1992-09-23,,33,183.0,80.0,2009-07-01,False,Norwich_45
+2562,Adam Drury,Adam,Drury,3.0,Defender,,England,GB-ENG,1978-08-29,,48,180.0,73.0,2002-08-01,False,Norwich_45
+19341,Russell Martin,Russell,Martin,5.0,Defender,,Scotland,GB-SCT,1986-01-04,England,40,183.0,74.0,2010-01-04,False,Norwich_45
+18144,Zak Whitbread,Zak,Whitbread,6.0,Defender,,United States,US,1984-03-04,,42,188.0,72.0,2010-01-08,False,Norwich_45
+15201,Leon Barnett,Leon,Barnett,20.0,Defender,,England,GB-ENG,1985-11-30,,40,185.0,71.0,2011-01-02,False,Norwich_45
+11078,Elliott Ward,Elliott,Ward,22.0,Defender,,England,GB-ENG,1985-01-19,,41,185.0,83.0,2010-05-26,False,Norwich_45
+19124,Marc Tierney,Marc,Tierney,23.0,Defender,,England,GB-ENG,1985-08-23,,41,184.0,71.0,2011-01-12,False,Norwich_45
+41727,Ryan Bennett,Ryan,Bennett,24.0,Defender,Right,England,GB-ENG,1990-03-06,,36,188.0,70.0,2012-01-31,False,Norwich_45
+49539,Kyle Naughton,Kyle,Naughton,25.0,Defender,Right,England,GB-ENG,1988-11-17,,37,180.0,73.0,2011-07-21,True,Norwich_45
+75880,Daniel Ayala,Daniel,Ayala,26.0,Defender,,Spain,ES,1990-11-07,Spain,35,190.0,81.0,2011-08-14,False,Norwich_45
+78472,George Francomb,George,Francomb,33.0,Defender,,England,GB-ENG,1991-09-08,England,35,180.0,75.0,2009-07-01,False,Norwich_45
+19569,Bradley Johnson,Bradley,Johnson,4.0,Midfielder,,England,GB-ENG,1987-04-28,,39,178.0,68.0,2011-07-01,False,Norwich_45
+14898,Andrew Crofts,Andrew,Crofts,7.0,Midfielder,Right,Wales,GB-WLS,1984-05-29,England,42,175.0,73.0,2010-05-21,False,Norwich_45
+38297,Jonny Howson,Jonny,Howson,8.0,Midfielder,,England,GB-ENG,1988-05-21,,38,180.0,77.0,2012-01-24,False,Norwich_45
+40451,Anthony Pilkington,Anthony,Pilkington,12.0,Midfielder,,Ireland,IE,1988-06-06,England,38,180.0,76.0,2011-07-06,False,Norwich_45
+28499,Wes Hoolahan,Wes,Hoolahan,14.0,Midfielder,,Ireland,IE,1982-05-20,Republic of Ireland,44,168.0,71.0,2008-07-01,False,Norwich_45
+41262,Elliott Bennett,Elliott,Bennett,17.0,Midfielder,,England,GB-ENG,1988-12-18,,37,175.0,69.0,2011-07-01,False,Norwich_45
+17812,David Fox,David,Fox,25.0,Midfielder,,England,GB-ENG,1983-12-13,,42,177.0,77.0,2010-07-01,False,Norwich_45
+4374,Simon Lappin,Simon,Lappin,26.0,Midfielder,,Scotland,GB-SCT,1983-01-25,,43,180.0,60.0,2007-01-31,False,Norwich_45
+60488,Tom Adeyemi,Tom,Adeyemi,27.0,Midfielder,,England,GB-ENG,1991-10-24,,34,185.0,78.0,2008-07-01,False,Norwich_45
+15237,Andrew Surman,Andrew,Surman,29.0,Midfielder,Left,England,GB-ENG,1986-08-20,South Africa,40,178.0,73.0,2010-07-01,False,Norwich_45
+79615,Josh Dawkin,Josh,Dawkin,29.0,Midfielder,,Wales,GB-WLS,1992-01-16,England,34,175.0,69.0,2009-11-20,False,Norwich_45
+90259,Matt Ball,Matt,Ball,30.0,Midfielder,,Northern Ireland,GB-NIR,1993-03-26,England,33,178.0,68.0,2010-07-01,False,Norwich_45
+59129,Korey Smith,Korey,Smith,32.0,Midfielder,Right,England,GB-ENG,1991-01-31,,35,183.0,78.0,2009-01-02,False,Norwich_45
+5741,Grant Holt,Grant,Holt,9.0,Forward,,England,GB-ENG,1981-04-12,,45,183.0,77.0,2009-07-25,False,Norwich_45
+19321,Simeon Jackson,Simeon,Jackson,10.0,Forward,Right,Canada,CA,1987-03-28,Jamaica,39,170.0,72.0,2010-07-16,False,Norwich_45
+40204,Steve Morison,Steve,Morison,16.0,Forward,,Wales,GB-WLS,1983-08-29,,43,188.0,85.0,2011-06-06,False,Norwich_45
+1409,Aaron Wilbraham,Aaron,Wilbraham,21.0,Forward,,England,GB-ENG,1979-10-21,,46,191.0,72.0,2011-01-01,False,Norwich_45
+39776,Chris Martin,Chris,Martin,25.0,Forward,,Scotland,GB-SCT,1988-11-04,England,37,184.0,73.0,2006-08-01,False,Norwich_45
+19916,James Vaughan,James,Vaughan,29.0,Forward,,England,GB-ENG,1988-07-14,,38,181.0,82.0,2011-06-01,False,Norwich_45
+3119,Paddy Kenny,Paddy,Kenny,1.0,Goalkeeper,,Ireland,IE,1978-05-17,,48,185.0,90.0,2010-07-01,False,QPR_52
+10589,Brian Murphy,Brian,Murphy,21.0,Goalkeeper,Right,Ireland,IE,1983-05-07,Republic of Ireland,43,185.0,83.0,2011-08-10,False,QPR_52
+4202,Radek Cerny,Radek,Cerny,24.0,Goalkeeper,,Czech Republic,CZ,1974-02-18,,52,191.0,85.0,2008-07-01,False,QPR_52
+73446,Elvijs Putnins,Elvijs,Putnins,43.0,Goalkeeper,,Latvia,LV,1991-06-12,,35,188.0,78.0,2009-07-01,False,QPR_52
+108559,Taylor Parmenter,Taylor,Parmenter,,Defender,,England,GB-ENG,1992-09-09,,33,178.0,73.0,2010-07-01,False,QPR_52
+92790,Michael Harriman,Michael,Harriman,,Defender,,Ireland,IE,1992-10-23,,33,168.0,65.0,2010-07-01,False,QPR_52
+27698,Matthew Connolly,Matthew,Connolly,,Defender,,England,GB-ENG,1987-09-24,,38,188.0,84.0,2008-01-02,False,QPR_52
+15272,Gary Borrowdale,Gary,Borrowdale,,Defender,,England,GB-ENG,1985-07-16,,41,183.0,76.0,2008-11-27,False,QPR_52
+20488,Armand Traore,Armand,Traore,3.0,Defender,,Senegal,SN,1989-10-08,France,36,185.0,81.0,2011-08-30,False,QPR_52
+19053,Nedum Onuoha,Nedum,Onuoha,5.0,Defender,,England,GB-ENG,1986-11-12,Nigeria,39,183.0,94.0,2012-01-26,False,QPR_52
+12674,Fitz Hall,Fitz,Hall,5.0,Defender,,England,GB-ENG,1980-12-20,,45,193.0,82.0,2008-01-04,False,QPR_52
+1059,Danny Gabbidon,Danny,Gabbidon,6.0,Defender,,Wales,GB-WLS,1979-08-08,,47,178.0,77.0,2011-07-25,False,QPR_52
+1216,Clint Hill,Clint,Hill,6.0,Defender,,England,GB-ENG,1978-10-19,,47,183.0,73.0,2010-07-01,False,QPR_52
+53238,Bruno Perone,Bruno,Caldini Perone,15.0,Defender,Right,Brazil,BR,1987-07-06,Brazil,39,191.0,87.0,2011-08-14,True,QPR_52
+1930,Luke Young,Luke,Young,21.0,Defender,,England,GB-ENG,1979-07-19,,47,183.0,77.0,2011-08-27,False,QPR_52
+18146,Peter Ramage,Peter,Ramage,27.0,Defender,,England,GB-ENG,1983-11-22,,42,185.0,76.0,2008-07-01,False,QPR_52
+87117,Max Ehmer,Max,Ehmer,28.0,Defender,,Germany,DE,1992-02-03,,34,188.0,70.0,2010-07-01,False,QPR_52
+5539,Danny Shittu,Danny,Shittu,28.0,Defender,,Nigeria,NG,1980-09-02,,46,191.0,96.0,2011-01-27,False,QPR_52
+19740,Taye Ismaila Taiwo,Taye Ismaila,Taiwo,34.0,Defender,Left,Nigeria,NG,1985-04-16,Nigeria,41,182.0,87.0,2012-01-23,True,QPR_52
+13898,Anton Ferdinand,Anton,Ferdinand,35.0,Defender,,England,GB-ENG,1985-02-18,,41,183.0,78.0,2011-08-31,False,QPR_52
+7664,Lee Cook,Lee,Cook,,Midfielder,,England,GB-ENG,1982-08-03,,44,175.0,70.0,2009-01-14,False,QPR_52
+80442,Samba Diakité,Samba,Diakité,,Midfielder,,Mali,ML,1989-01-24,France,37,185.0,74.0,2012-01-29,True,QPR_52
+49281,Angelo Balanta,Angelo,Balanta,,Midfielder,,Colombia,CO,1990-07-01,,36,179.0,75.0,2007-12-01,False,QPR_52
+91128,Bruno Andrade,Bruno Miguel,Carvalho Andrade,,Midfielder,,Portugal,PT,1993-10-02,,32,175.0,74.0,2010-07-01,False,QPR_52
+1420,Shaun Derry,Shaun,Derry,4.0,Midfielder,,England,GB-ENG,1977-12-06,,48,183.0,82.0,2010-06-22,False,QPR_52
+15276,Joey Barton,Joey,Barton,8.0,Midfielder,,England,GB-ENG,1982-09-02,,44,172.0,70.0,2011-08-26,False,QPR_52
+1212,Shaun Wright-Phillips,Shaun,Wright-Phillips,11.0,Midfielder,,England,GB-ENG,1981-10-25,,44,168.0,64.0,2011-08-31,False,QPR_52
+19196,Jamie Mackie,Jamie,Mackie,12.0,Midfielder,,Scotland,GB-SCT,1985-09-22,,40,173.0,71.0,2010-05-18,False,QPR_52
+18586,Ákos Buzsáky,Ákos,Buzsáky,14.0,Midfielder,,Hungary,HU,1982-05-07,,44,180.0,74.0,2007-10-30,False,QPR_52
+92789,Michael Doughty,Michael,Doughty,16.0,Midfielder,,England,GB-ENG,1992-11-20,,33,185.0,80.0,2010-07-01,False,QPR_52
+1840,Kieron Dyer,Kieron,Dyer,18.0,Midfielder,,England,GB-ENG,1978-12-29,,47,173.0,65.0,2011-07-13,False,QPR_52
+67731,Alejandro Faurlin,Alejandro,Faurlin,18.0,Midfielder,Left,Argentina,AR,1986-08-09,Argentina,40,185.0,79.0,2009-07-07,False,QPR_52
+2019,Tommy Smith,Tommy,Smith,21.0,Midfielder,,England,GB-ENG,1980-05-22,,46,175.0,71.0,2010-08-31,False,QPR_52
+19946,Hogan Ephraim,Hogan,Ephraim,22.0,Midfielder,,England,GB-ENG,1988-03-31,,38,175.0,70.0,2008-01-02,False,QPR_52
+39765,Adel Taarabt,Adel,Taarabt,27.0,Midfielder,Right,Morocco,MA,1989-05-24,Morocco,37,178.0,72.0,2010-08-05,False,QPR_52
+105186,Jordan Gibbons,Jordan,Gibbons,43.0,Midfielder,,England,GB-ENG,1993-11-18,England,32,179.0,74.0,2011-07-01,False,QPR_52
+167892,Petros Skapetis,Petros,Skapetis,,Forward,,Australia,AU,1995-01-13,,31,177.0,80.0,2012-03-07,False,QPR_52
+10550,Rowan Vine,Rowan,Vine,,Forward,,England,GB-ENG,1982-09-21,,43,185.0,75.0,2008-01-08,False,QPR_52
+6286,Djibril Cissé,Djibril,Cissé,9.0,Forward,Right,France,FR,1981-08-12,France,45,183.0,83.0,2012-01-31,False,QPR_52
+5730,Patrick Agyemang,Patrick,Agyemang,19.0,Forward,,Ghana,GH,1980-09-29,,45,185.0,89.0,2008-01-03,False,QPR_52
+3731,Heidar Helguson,Heidar,Helguson,22.0,Forward,,Iceland,IS,1977-08-22,,49,178.0,78.0,2008-11-20,False,QPR_52
+4570,Bobby Zamora,Bobby,Zamora,25.0,Forward,,England,GB-ENG,1981-01-16,,45,185.0,75.0,2012-01-31,False,QPR_52
+103328,Tom Hitchcock,Tom,Hitchcock,29.0,Forward,,England,GB-ENG,1992-10-01,,33,178.0,71.0,2012-03-01,False,QPR_52
+59970,Federico Macheda,Federico,Macheda,33.0,Forward,Right,Italy,IT,1991-08-22,Italy,35,185.0,77.0,2012-01-01,True,QPR_52
+5692,Robert Hulse,Robert,Hulse,34.0,Forward,,England,GB-ENG,1979-10-25,,46,185.0,78.0,2010-08-31,False,QPR_52
+93797,Mo Shariff,Abdalla Mohamed,Shariff,34.0,Forward,,England,GB-ENG,1993-03-05,,33,177.0,64.0,2011-07-01,False,QPR_52
+4255,Jay Bothroyd,Jay,Bothroyd,37.0,Forward,Right,England,GB-ENG,1982-05-07,,44,191.0,82.0,2011-07-13,False,QPR_52
+19645,DJ Campbell,Dudley,Campbell,39.0,Forward,,England,GB-ENG,1981-11-12,,44,178.0,72.0,2011-08-04,False,QPR_52
+90815,Troy Hewitt,Troy,Hewitt,45.0,Forward,,England,GB-ENG,1990-02-10,,36,183.0,79.0,2011-08-18,False,QPR_52
+11662,Ben Alnwick,Ben,Alnwick,,Goalkeeper,,England,GB-ENG,1987-01-01,,39,188.0,81.0,2007-01-02,False,Spurs_6
+18656,Heurelho Gomes,Heurelho,da Silva Gomes,1.0,Goalkeeper,Right,Brazil,BR,1981-02-15,Brazil,45,191.0,91.0,2008-07-30,False,Spurs_6
+1708,Carlo Cudicini,Carlo,Cudicini,23.0,Goalkeeper,,Italy,IT,1973-09-06,,53,185.0,74.0,2009-01-26,False,Spurs_6
+1803,Brad Friedel,Brad,Friedel,24.0,Goalkeeper,,United States,US,1971-05-18,,55,191.0,92.0,2011-07-01,False,Spurs_6
+50093,David Button,David,Button,35.0,Goalkeeper,Right,England,GB-ENG,1989-02-27,,37,191.0,87.0,2007-07-01,False,Spurs_6
+81012,Ryan Fredericks,Ryan,Fredericks,,Defender,Right,England,GB-ENG,1992-10-10,,33,181.0,74.0,2009-07-01,False,Spurs_6
+61887,Bongani Khumalo,Bongani,Khumalo,,Defender,Right,South Africa,ZA,1987-01-06,Eswatini,39,188.0,82.0,2011-01-07,False,Spurs_6
+38290,Danny Rose,Danny,Rose,,Defender,Left,England,GB-ENG,1990-07-02,England,36,173.0,72.0,2007-07-26,False,Spurs_6
+58621,Kyle Walker,Kyle,Walker,2.0,Defender,Right,England,GB-ENG,1990-05-28,England,36,178.0,80.0,2009-07-22,False,Spurs_6
+37742,Younes Kaboul,Younes,Kaboul,4.0,Defender,,France,FR,1986-01-04,,40,193.0,87.0,2010-01-30,False,Spurs_6
+6254,William Gallas,William,Gallas,13.0,Defender,,France,FR,1977-08-17,,49,181.0,69.0,2010-08-24,False,Spurs_6
+49539,Kyle Naughton,Kyle,Naughton,16.0,Defender,Right,England,GB-ENG,1988-11-17,,37,180.0,73.0,2009-07-21,False,Spurs_6
+42744,Sebastien Bassong,Sebastien,Bassong,19.0,Defender,,Cameroon,CM,1986-07-09,,40,187.0,73.0,2009-08-07,False,Spurs_6
+12679,Michael Dawson,Michael,Dawson,20.0,Defender,,England,GB-ENG,1983-11-18,,42,188.0,76.0,2005-01-31,False,Spurs_6
+38462,Vedran Corluka,Vedran,Corluka,22.0,Defender,Right,Croatia,HR,1986-02-05,Bosnia and Herzegovina,40,192.0,84.0,2008-09-01,False,Spurs_6
+1934,Ledley King,Ledley,King,26.0,Defender,,England,GB-ENG,1980-10-12,,45,188.0,82.0,1998-08-01,False,Spurs_6
+28146,Benoit Assou-Ekotto,Benoit,Assou-Ekotto,32.0,Defender,,Cameroon,CM,1984-03-24,France,42,178.0,70.0,2006-07-01,False,Spurs_6
+68815,Steven Caulker,Steven,Caulker,33.0,Defender,Right,Sierra Leone,SL,1991-12-29,England,34,191.0,76.0,2009-07-01,False,Spurs_6
+19718,Ryan Nelsen,Ryan,Nelsen,33.0,Defender,,New Zealand,NZ,1977-10-18,,48,185.0,77.0,2012-02-02,False,Spurs_6
+54469,Adam Smith,Adam,Smith,39.0,Defender,Right,England,GB-ENG,1991-04-29,,35,180.0,78.0,2007-07-01,False,Spurs_6
+106449,Kevin Stewart,Kevin,Stewart,59.0,Defender,,Jamaica,JM,1993-09-07,England,33,181.0,73.0,2011-07-01,False,Spurs_6
+106451,Jack Barthram,Jack,Barthram,60.0,Defender,,England,GB-ENG,1993-10-13,,32,184.0,73.0,2011-07-01,False,Spurs_6
+119230,Lee Angol,Lee,Angol,,Midfielder,,England,GB-ENG,1994-08-04,,32,187.0,72.0,2011-07-01,False,Spurs_6
+1411,Scott Parker,Scott,Parker,6.0,Midfielder,,England,GB-ENG,1980-10-13,,45,180.0,70.0,2011-08-31,False,Spurs_6
+15109,Tom Huddlestone,Tom,Huddlestone,6.0,Midfielder,,England,GB-ENG,1986-12-28,,39,188.0,80.0,2005-07-01,False,Spurs_6
+58791,Ryan Mason,Ryan,Mason,8.0,Midfielder,,England,GB-ENG,1991-06-13,,35,175.0,68.0,2008-07-01,False,Spurs_6
+4611,Rafael van der Vaart,Rafael,van der Vaart,10.0,Midfielder,Left,Netherlands,NL,1983-02-11,Netherlands,43,176.0,74.0,2010-08-31,False,Spurs_6
+36903,Gareth Bale,Gareth,Bale,11.0,Midfielder,Left,Wales,GB-WLS,1989-07-16,Wales,37,186.0,81.0,2007-05-25,False,Spurs_6
+37055,Luka Modric,Luka,Modric,14.0,Midfielder,Right,Croatia,HR,1985-09-09,Croatia,40,172.0,66.0,2008-07-01,False,Spurs_6
+15440,David Bentley,David,Bentley,15.0,Midfielder,,England,GB-ENG,1984-08-27,,42,175.0,68.0,2008-07-31,False,Spurs_6
+60252,Andros Townsend,Andros,Townsend,17.0,Midfielder,Left,England,GB-ENG,1991-07-16,England,35,181.0,77.0,2008-07-01,False,Spurs_6
+28097,Niko Kranjcar,Niko,Kranjcar,21.0,Midfielder,,Croatia,HR,1984-08-13,Croatia,42,186.0,84.0,2009-09-01,False,Spurs_6
+10451,Jermaine Jenas,Jermaine,Jenas,21.0,Midfielder,,England,GB-ENG,1983-02-18,,43,180.0,73.0,2005-08-31,False,Spurs_6
+106450,Alex Pritchard,Alex,Pritchard,24.0,Midfielder,Right,England,GB-ENG,1993-05-03,England,33,171.0,62.0,2011-07-01,False,Spurs_6
+17349,Aaron Lennon,Aaron,Lennon,25.0,Midfielder,Right,England,GB-ENG,1987-04-16,England,39,165.0,63.0,2005-07-01,False,Spurs_6
+51960,Iago Falque,Iago,Falque,27.0,Midfielder,Left,Spain,ES,1990-01-04,Spain,36,172.0,70.0,2012-01-16,False,Spurs_6
+93464,Tom Carroll,Tom,Carroll,28.0,Midfielder,,England,GB-ENG,1992-05-28,,34,177.0,71.0,2010-07-01,False,Spurs_6
+49944,Jake Livermore,Jake,Livermore,29.0,Midfielder,Right,England,GB-ENG,1989-11-14,,36,180.0,76.0,2006-06-01,False,Spurs_6
+52876,Sandro,Sandro Ranieri,Guimarães Cordeiro,30.0,Midfielder,Right,Brazil,BR,1989-03-15,Brazil,37,187.0,82.0,2010-08-18,False,Spurs_6
+101623,Cristian Ceballos,Cristian,Ceballos,39.0,Midfielder,Left,Spain,ES,1992-12-03,Spain,33,173.0,77.0,2011-07-01,False,Spurs_6
+7525,Steven Pienaar,Steven,Pienaar,40.0,Midfielder,,South Africa,ZA,1982-03-17,South Africa,44,170.0,69.0,2011-01-19,False,Spurs_6
+48897,John Bostock,John,Bostock,41.0,Midfielder,Left,Trinidad & Tobago,TT,1992-01-15,,34,179.0,75.0,2008-07-09,False,Spurs_6
+48759,Simon Dawkins,Simon,Dawkins,42.0,Midfielder,Right,Jamaica,JM,1987-12-01,England,38,178.0,88.0,2007-07-01,False,Spurs_6
+98695,Jake Nicholson,Jake,Nicholson,47.0,Midfielder,,England,GB-ENG,1992-07-19,,34,183.0,73.0,2010-07-01,False,Spurs_6
+106606,Massimo Luongo,Massimo,Luongo,48.0,Midfielder,Right,Australia,AU,1992-09-25,Australia,33,176.0,66.0,2011-07-01,False,Spurs_6
+59032,Dean Parrett,Dean,Parrett,58.0,Midfielder,,England,GB-ENG,1991-11-16,,34,179.0,74.0,2008-12-01,False,Spurs_6
+104517,Kudos Oyenuga,Kudos,Oyenuga,,Forward,,England,GB-ENG,1993-03-18,,33,176.0,77.0,2011-07-01,False,Spurs_6
+102163,Souleymane Coulibaly,Souleymane,Coulibaly,,Forward,Right,Cote d’Ivoire,CI,1994-12-26,Côte d'Ivoire,31,172.0,70.0,2011-07-01,False,Spurs_6
+17500,Emmanuel Adebayor,Emmanuel,Adebayor,10.0,Forward,Right,Togo,TG,1984-02-26,Togo,42,191.0,82.0,2011-08-25,True,Spurs_6
+78830,Harry Kane,Harry,Kane,10.0,Forward,Right,England,GB-ENG,1993-07-28,England,33,188.0,86.0,2009-07-01,False,Spurs_6
+4396,Louis Saha,Louis,Saha,15.0,Forward,Left,France,FR,1978-08-08,France,48,185.0,69.0,2012-01-31,True,Spurs_6
+40275,Giovani dos Santos,Giovani,dos Santos,17.0,Forward,Left,Mexico,MX,1989-05-11,Mexico,37,174.0,71.0,2008-07-01,False,Spurs_6
+7958,Jermain Defoe,Jermain,Defoe,18.0,Forward,,England,GB-ENG,1982-10-07,England,43,171.0,65.0,2009-01-09,False,Spurs_6
+58790,Jonathan Obika,Jonathan,Obika,45.0,Forward,Right,England,GB-ENG,1990-09-12,England,35,182.0,76.0,2008-07-01,False,Spurs_6
+95703,Cameron Lancaster,Cameron,Lancaster,53.0,Forward,,England,GB-ENG,1992-11-05,England,33,183.0,86.0,2010-07-01,False,Spurs_6
+40349,Asmir Begovic,Asmir,Begovic,1.0,Goalkeeper,Right,Bosnia & Herzegovina,BA,1987-06-20,Bosnia and Herzegovina,39,199.0,101.0,2010-02-01,False,Stoke_110
+1362,Carlo Nash,Carlo,Nash,27.0,Goalkeeper,,England,GB-ENG,1973-09-13,,52,196.0,89.0,2010-08-01,False,Stoke_110
+1945,Thomas Sørensen,Thomas,Sørensen,29.0,Goalkeeper,,Denmark,DK,1976-06-12,,50,196.0,89.0,2008-07-30,False,Stoke_110
+2399,Danny Higginbotham,Danny,Higginbotham,3.0,Defender,,Gibraltar,GI,1978-12-29,England,47,188.0,78.0,2008-09-01,False,Stoke_110
+12413,Robert Huth,Robert,Huth,4.0,Defender,,Germany,DE,1984-08-18,,42,191.0,99.0,2009-08-27,False,Stoke_110
+19393,Danny Collins,Danny,Collins,5.0,Defender,,Wales,GB-WLS,1980-08-06,,46,185.0,75.0,2009-09-01,False,Stoke_110
+32318,Marc Wilson,Marc,Wilson,12.0,Defender,,Ireland,IE,1987-08-17,Northern Ireland,39,188.0,80.0,2010-08-31,False,Stoke_110
+37869,Ryan Shawcross,Ryan,Shawcross,17.0,Defender,,England,GB-ENG,1987-10-04,England,38,191.0,76.0,2008-01-01,False,Stoke_110
+1640,Matt Upson,Matt,Upson,20.0,Defender,,England,GB-ENG,1979-04-18,,47,185.0,72.0,2011-08-09,False,Stoke_110
+19714,Andy Wilkinson,Andy,Wilkinson,28.0,Defender,,England,GB-ENG,1984-08-06,,42,180.0,69.0,2001-08-01,False,Stoke_110
+45158,Ryan Shotton,Ryan,Shotton,30.0,Defender,,England,GB-ENG,1988-10-30,,37,191.0,85.0,2007-07-01,False,Stoke_110
+973,Jonathan Woodgate,Jonathan,Woodgate,39.0,Defender,,England,GB-ENG,1980-01-22,,46,188.0,80.0,2011-07-11,False,Stoke_110
+12150,Glenn Whelan,Glenn,Whelan,6.0,Midfielder,,Ireland,IE,1984-01-13,Republic of Ireland,42,180.0,79.0,2008-01-31,False,Stoke_110
+3658,Jermaine Pennant,Jermaine,Pennant,7.0,Midfielder,,England,GB-ENG,1983-01-15,,43,173.0,64.0,2011-01-01,False,Stoke_110
+18074,Tom Soares,Tom,Soares,8.0,Midfielder,,England,GB-ENG,1986-07-10,,40,183.0,72.0,2008-09-01,False,Stoke_110
+34296,Wilson Palacios,Wilson,Palacios,8.0,Midfielder,,Honduras,HN,1984-07-29,Honduras,42,178.0,71.0,2011-08-31,False,Stoke_110
+6769,Salif Diao,Salif,Diao,15.0,Midfielder,,Senegal,SN,1977-02-10,,49,185.0,73.0,2006-10-10,False,Stoke_110
+5589,Dean Whitehead,Dean,Whitehead,18.0,Midfielder,,England,GB-ENG,1982-01-12,,44,180.0,77.0,2009-07-24,False,Stoke_110
+11535,Michael Tonge,Michael,Tonge,23.0,Midfielder,,England,GB-ENG,1983-04-07,,43,183.0,74.0,2008-09-01,False,Stoke_110
+1679,Rory Delap,Rory,Delap,24.0,Midfielder,,Ireland,IE,1976-07-06,,50,183.0,74.0,2006-10-11,False,Stoke_110
+2570,Matthew Etherington,Matthew,Etherington,26.0,Midfielder,,England,GB-ENG,1981-08-14,,45,178.0,67.0,2009-01-09,False,Stoke_110
+57310,Diego Arismendi,Diego,Arismendi,32.0,Midfielder,Right,Uruguay,UY,1988-01-25,Uruguay,38,189.0,77.0,2009-08-31,False,Stoke_110
+67734,Matthew Lund,Matthew,Lund,36.0,Midfielder,,Northern Ireland,GB-NIR,1990-11-21,,35,170.0,61.0,2009-07-07,False,Stoke_110
+84489,Florent Cuvelier,Florent,Cuvelier,38.0,Midfielder,,Belgium,BE,1992-09-12,,33,182.0,72.0,2010-07-08,False,Stoke_110
+109968,Michael Clarkson,Michael,Clarkson,41.0,Midfielder,,England,GB-ENG,1993-12-11,,32,180.0,80.0,2011-07-01,False,Stoke_110
+109966,Lucas Dawson,Lucas,Dawson,44.0,Midfielder,,England,GB-ENG,1993-11-12,,32,186.0,75.0,2011-07-01,False,Stoke_110
+108819,Ryan Brunt,Ryan,Brunt,,Forward,,England,GB-ENG,1993-05-26,,33,185.0,75.0,2011-06-01,False,Stoke_110
+18215,Kenwyne Jones,Kenwyne,Jones,9.0,Forward,,Trinidad & Tobago,TT,1984-10-05,,41,188.0,84.0,2010-08-11,False,Stoke_110
+11721,Ricardo Fuller,Ricardo,Fuller,10.0,Forward,,Jamaica,JM,1979-10-31,,46,191.0,78.0,2006-08-31,False,Stoke_110
+10370,Mamady Sidibe,Mamady,Sidibe,11.0,Forward,,Mali,ML,1979-12-18,,46,193.0,77.0,2002-08-01,False,Stoke_110
+12813,Jonathan Walters,Jonathan,Walters,19.0,Forward,,Ireland,IE,1983-09-20,,42,183.0,79.0,2010-08-18,False,Stoke_110
+3773,Peter Crouch,Peter,Crouch,25.0,Forward,,England,GB-ENG,1981-01-30,,45,201.0,75.0,2011-08-31,False,Stoke_110
+18804,Cameron Jerome,Cameron,Jerome,33.0,Forward,Right,England,GB-ENG,1986-08-14,England,40,185.0,85.0,2011-08-31,False,Stoke_110
+76429,Louis Moult,Louis,Moult,42.0,Forward,Right,England,GB-ENG,1992-05-14,,34,183.0,85.0,2009-07-01,False,Stoke_110
+110690,Ben Wilson,Ben,Wilson,,Goalkeeper,,England,GB-ENG,1992-08-09,,34,186.0,70.0,2011-07-01,False,Sunderland_56
+5207,Craig Gordon,Craig,Gordon,1.0,Goalkeeper,,Scotland,GB-SCT,1982-12-31,,43,193.0,83.0,2007-08-08,False,Sunderland_56
+111234,Jordan Pickford,Jordan,Pickford,13.0,Goalkeeper,Left,England,GB-ENG,1994-03-07,England,32,185.0,82.0,2011-07-01,False,Sunderland_56
+20531,Keiren Westwood,Keiren,Westwood,20.0,Goalkeeper,,Ireland,IE,1984-10-23,,41,187.0,92.0,2011-07-01,False,Sunderland_56
+66797,Simon Mignolet,Simon,Mignolet,22.0,Goalkeeper,Right,Belgium,BE,1988-03-06,Belgium,38,193.0,88.0,2010-06-17,False,Sunderland_56
+19478,Trevor Carson,Trevor,Carson,24.0,Goalkeeper,Right,Northern Ireland,GB-NIR,1988-03-05,Northern Ireland,38,185.0,85.0,2004-07-01,False,Sunderland_56
+111573,Liam Bagnall,Liam,Bagnall,,Defender,,Northern Ireland,GB-NIR,1992-05-17,,34,180.0,74.0,2011-07-01,False,Sunderland_56
+55658,Marcos Angeleri,Marcos,Angeleri,,Defender,,Argentina,AR,1983-04-07,Argentina,43,182.0,76.0,2010-07-25,False,Sunderland_56
+17997,Phil Bardsley,Phil,Bardsley,2.0,Defender,Right,Scotland,GB-SCT,1985-06-28,,41,180.0,74.0,2008-01-22,False,Sunderland_56
+1940,Wayne Bridge,Wayne,Bridge,3.0,Defender,,England,GB-ENG,1980-08-05,,46,178.0,69.0,2012-01-31,True,Sunderland_56
+15864,Michael Turner,Michael,Turner,4.0,Defender,,England,GB-ENG,1983-11-09,,42,193.0,84.0,2009-08-31,False,Sunderland_56
+1841,Wes Brown,Wes,Brown,5.0,Defender,,England,GB-ENG,1979-10-13,,46,185.0,77.0,2011-07-07,False,Sunderland_56
+14919,Matthew Kilgallon,Matthew,Kilgallon,12.0,Defender,,England,GB-ENG,1984-01-08,,42,188.0,81.0,2010-01-21,False,Sunderland_56
+3736,John O'Shea,John,O'Shea,16.0,Defender,,Ireland,IE,1981-04-30,,45,191.0,75.0,2011-07-07,False,Sunderland_56
+1131,Titus Bramble,Titus,Bramble,19.0,Defender,,England,GB-ENG,1981-07-31,,45,185.0,86.0,2010-07-23,False,Sunderland_56
+5609,George McCartney,George,McCartney,23.0,Defender,,Northern Ireland,GB-NIR,1981-04-29,,45,180.0,69.0,2008-09-01,False,Sunderland_56
+11248,Sotirios Kyrgiakos,Sotirios,Kyrgiakos,25.0,Defender,Right,Greece,GR,1979-07-23,Greece,47,193.0,88.0,2012-01-31,True,Sunderland_56
+91417,Blair Adams,Blair,Adams,34.0,Defender,,England,GB-ENG,1991-09-08,England,35,180.0,72.0,2010-11-01,False,Sunderland_56
+58614,Michael Liddle,Michael,Liddle,35.0,Defender,,Ireland,IE,1989-12-25,,36,173.0,68.0,2008-07-01,False,Sunderland_56
+97580,Louis Laing,Louis,Laing,40.0,Defender,,England,GB-ENG,1993-03-06,,33,181.0,76.0,2010-07-01,False,Sunderland_56
+108416,John Egan,John,Egan,42.0,Defender,Right,Ireland,IE,1992-10-20,,33,185.0,75.0,2011-07-01,False,Sunderland_56
+28448,Lee Cattermole,Lee,Cattermole,6.0,Midfielder,,England,GB-ENG,1988-03-21,England,38,178.0,76.0,2009-08-12,False,Sunderland_56
+19057,Sebastian Larsson,Sebastian,Larsson,7.0,Midfielder,Right,Sweden,SE,1985-06-06,Sweden,41,178.0,70.0,2011-07-01,False,Sunderland_56
+28468,Craig Gardner,Craig,Gardner,8.0,Midfielder,,England,GB-ENG,1986-11-25,,39,178.0,76.0,2011-07-01,False,Sunderland_56
+15073,Kieran Richardson,Kieran,Richardson,11.0,Midfielder,,England,GB-ENG,1984-10-21,,41,173.0,71.0,2007-07-16,False,Sunderland_56
+58771,Jack Colback,Jack,Colback,14.0,Midfielder,Left,England,GB-ENG,1989-10-24,,36,177.0,77.0,2008-11-20,False,Sunderland_56
+7631,David Vaughan,David,Vaughan,15.0,Midfielder,,Wales,GB-WLS,1983-02-18,,43,171.0,70.0,2011-07-08,False,Sunderland_56
+53371,David Meyler,David,Meyler,18.0,Midfielder,,Ireland,IE,1989-05-29,Republic of Ireland,37,189.0,81.0,2008-07-25,False,Sunderland_56
+63370,James McClean,James,McClean,23.0,Midfielder,,Ireland,IE,1989-04-22,Northern Ireland,37,180.0,70.0,2011-08-09,False,Sunderland_56
+37339,Ahmed El Mohamady,Ahmed Eissa,El Mohamady Abdel Fattah,27.0,Midfielder,Right,Egypt,EG,1987-09-09,Egypt,38,183.0,75.0,2011-06-01,False,Sunderland_56
+34392,Stéphane Sessègnon,Stéphane,Sessègnon,28.0,Midfielder,Right,Benin,BJ,1984-06-01,Benin,42,172.0,72.0,2011-01-29,False,Sunderland_56
+94738,Billy Knott,Billy,Knott,34.0,Midfielder,,England,GB-ENG,1992-11-28,,33,173.0,71.0,2010-07-01,False,Sunderland_56
+78827,Adam Reed,Adam,Reed,37.0,Midfielder,,Philippines,PH,1991-05-08,,35,165.0,55.0,2009-07-01,False,Sunderland_56
+88450,Robbie Weir,Robbie,Weir,37.0,Midfielder,Left,Northern Ireland,GB-NIR,1988-12-09,,37,175.0,73.0,2010-07-01,False,Sunderland_56
+88499,Roarie Deacon,Roarie,Deacon,,Forward,,England,GB-ENG,1991-10-12,,34,170.0,68.0,2011-07-01,False,Sunderland_56
+28541,Fraizer Campbell,Fraizer,Campbell,9.0,Forward,,England,GB-ENG,1987-09-13,,38,172.0,82.0,2009-07-11,False,Sunderland_56
+59125,Connor Wickham,Connor,Wickham,10.0,Forward,Right,England,GB-ENG,1993-03-31,,33,191.0,90.0,2011-06-29,False,Sunderland_56
+86834,Oumare Tounkara,Oumare,Tounkara,21.0,Forward,,France,FR,1990-05-25,,36,187.0,78.0,2009-07-01,False,Sunderland_56
+75996,Jordan Cook,Jordan,Cook,26.0,Forward,,England,GB-ENG,1990-03-20,,36,174.0,80.0,2008-08-01,False,Sunderland_56
+98769,Ji Dong-Won,Dong-Won,Ji,27.0,Forward,Right,South Korea,KR,1991-05-28,Korea Republic,35,188.0,81.0,2011-07-01,False,Sunderland_56
+80061,Ryan Noble,Ryan,Noble,33.0,Forward,,England,GB-ENG,1991-06-11,,35,180.0,66.0,2009-07-01,False,Sunderland_56
+96114,Craig Lynch,Craig,Lynch,38.0,Forward,,England,GB-ENG,1992-03-25,,34,175.0,64.0,2010-07-01,False,Sunderland_56
+27697,Nicklas Bendtner,Nicklas,Bendtner,52.0,Forward,Right,Denmark,DK,1988-01-16,Denmark,38,193.0,84.0,2011-08-31,True,Sunderland_56
+39215,Michel Vorm,Michel,Vorm,1.0,Goalkeeper,,Netherlands,NL,1983-10-20,Netherlands,42,183.0,84.0,2011-08-10,False,Swansea_80
+60084,David Cornell,David,Cornell,13.0,Goalkeeper,Right,Wales,GB-WLS,1991-03-28,,35,180.0,73.0,2008-07-01,False,Swansea_80
+18042,José Moreira,José Filipe,da Silva Moreira,21.0,Goalkeeper,,Portugal,PT,1982-03-20,Portugal,44,185.0,83.0,2011-07-01,False,Swansea_80
+5288,Gerhard Tremmel,Gerhard,Tremmel,25.0,Goalkeeper,Right,Germany,DE,1978-11-16,Germany,47,190.0,89.0,2011-08-31,False,Swansea_80
+84933,Daniel Alfei,Daniel,Alfei,,Defender,,Wales,GB-WLS,1992-02-23,,34,180.0,77.0,2010-07-01,False,Swansea_80
+47390,Neil Taylor,Neil,Taylor,3.0,Defender,Left,Wales,GB-WLS,1989-02-07,Wales,37,176.0,64.0,2010-06-30,False,Swansea_80
+68815,Steven Caulker,Steven,Caulker,4.0,Defender,Right,Sierra Leone,SL,1991-12-29,England,34,191.0,76.0,2011-07-01,True,Swansea_80
+11883,Alan Tate,Alan,Tate,5.0,Defender,,England,GB-ENG,1982-09-02,,44,185.0,85.0,2004-02-06,False,Swansea_80
+19159,Ashley Williams,Ashley,Williams,6.0,Defender,,Wales,GB-WLS,1984-08-23,,42,183.0,77.0,2008-03-27,False,Swansea_80
+1950,Garry Monk,Garry,Monk,16.0,Defender,,England,GB-ENG,1979-03-06,,47,183.0,81.0,2004-07-01,False,Swansea_80
+51511,Federico Bessone,Federico,Bessone,21.0,Defender,,Argentina,AR,1984-01-23,,42,179.0,72.0,2011-08-31,False,Swansea_80
+42996,Angel Rangel,Angel,Rangel,22.0,Defender,,Spain,ES,1982-11-28,,43,188.0,84.0,2007-06-29,False,Swansea_80
+80598,Darnel Situ,Darnel,Situ-Buyente,23.0,Defender,,France,FR,1992-03-18,,34,187.0,77.0,2011-08-31,False,Swansea_80
+73983,Curtis Obeng,Curtis,Obeng,28.0,Defender,,England,GB-ENG,1989-02-14,,37,173.0,67.0,2012-01-31,False,Swansea_80
+73459,Jazz Richards,Jazz,Richards,29.0,Defender,,Wales,GB-WLS,1991-04-12,,35,185.0,78.0,2009-07-01,False,Swansea_80
+115556,Ben Davies,Ben,Davies,33.0,Defender,Left,Wales,GB-WLS,1993-04-24,Wales,33,181.0,77.0,2012-04-24,False,Swansea_80
+84930,Joe Walsh,Joe,Walsh,34.0,Defender,,Wales,GB-WLS,1992-05-13,,34,180.0,81.0,2010-07-01,False,Swansea_80
+39016,Ferrie Bodde,Ferrie,Bodde,6.0,Midfielder,,Netherlands,NL,1982-05-05,,44,178.0,73.0,2007-07-22,False,Swansea_80
+15114,Leon Britton,Leon,Britton,7.0,Midfielder,,England,GB-ENG,1982-09-16,,43,168.0,64.0,2011-01-20,False,Swansea_80
+20589,Andrea Orlandi,Andrea,Orlandi,8.0,Midfielder,Left,Spain,ES,1984-08-03,Spain,42,180.0,78.0,2007-09-21,False,Swansea_80
+19688,Scott Sinclair,Scott,Sinclair,11.0,Midfielder,,England,GB-ENG,1989-03-25,,37,175.0,64.0,2010-08-09,False,Swansea_80
+21083,Nathan Dyer,Nathan,Dyer,12.0,Midfielder,,England,GB-ENG,1987-11-29,,38,165.0,60.0,2009-07-01,False,Swansea_80
+11829,Wayne Routledge,Wayne,Routledge,15.0,Midfielder,,England,GB-ENG,1985-01-07,,41,170.0,64.0,2011-08-04,False,Swansea_80
+88821,Josh McEachran,Josh,McEachran,17.0,Midfielder,,England,GB-ENG,1993-03-01,England,33,178.0,66.0,2012-01-18,True,Swansea_80
+40555,Joe Allen,Joe,Allen,24.0,Midfielder,Right,Wales,GB-WLS,1990-03-14,Wales,36,170.0,62.0,2007-01-06,False,Swansea_80
+39217,Kemy Agustien,Germaine Hesus,Agustien,26.0,Midfielder,,Curacao,CW,1986-08-20,Netherlands Antilles,40,175.0,75.0,2010-10-07,False,Swansea_80
+1936,Mark Gower,Mark,Gower,27.0,Midfielder,,England,GB-ENG,1978-10-05,,47,180.0,75.0,2008-07-01,False,Swansea_80
+18854,Scott Donnelly,Scott,Donnelly,30.0,Midfielder,,England,GB-ENG,1987-12-25,,38,173.0,74.0,2010-07-01,False,Swansea_80
+82055,Lee Lucas,Lee,Lucas,31.0,Midfielder,,Wales,GB-WLS,1992-06-10,Wales,34,180.0,74.0,2009-06-01,False,Swansea_80
+115557,Gwion Edwards,Gwion,Edwards,38.0,Midfielder,,Wales,GB-WLS,1993-03-01,,33,175.0,76.0,2011-07-01,False,Swansea_80
+113693,Kurtis March,Kurtis,March,39.0,Midfielder,,Wales,GB-WLS,1993-04-30,,33,175.0,71.0,2011-07-01,False,Swansea_80
+55422,Gylfi Sigurdsson,Gylfi,Sigurdsson,42.0,Midfielder,Right,Iceland,IS,1989-09-08,Iceland,37,186.0,79.0,2012-01-02,True,Swansea_80
+15398,Danny Graham,Daniel,Graham,10.0,Forward,,England,GB-ENG,1985-08-12,,41,183.0,87.0,2011-06-07,False,Swansea_80
+17955,Stephen Dobbie,Stephen,Dobbie,14.0,Forward,,Scotland,GB-SCT,1982-12-05,Scotland,43,178.0,65.0,2009-05-25,False,Swansea_80
+14166,Leroy Lita,Leroy,Lita,18.0,Forward,,England,GB-ENG,1984-12-28,,41,170.0,75.0,2011-07-29,False,Swansea_80
+15428,Luke Moore,Luke,Moore,19.0,Forward,,England,GB-ENG,1986-02-13,England,40,176.0,76.0,2011-01-07,False,Swansea_80
+73463,Casey Thomas,Casey,Thomas,36.0,Forward,,Wales,GB-WLS,1990-11-14,,35,179.0,76.0,2009-07-01,False,Swansea_80
+89505,Rory Donnelly,Rory,Donnelly,41.0,Forward,,Northern Ireland,GB-NIR,1992-02-18,,34,188.0,81.0,2012-01-10,False,Swansea_80
+41705,Brad Guzan,Brad,Guzan,1.0,Goalkeeper,Left,United States,US,1984-09-09,USA,41,193.0,94.0,2008-08-01,False,Villa_7
+1822,Shay Given,Shay,Given,31.0,Goalkeeper,,Ireland,IE,1976-04-20,,50,185.0,84.0,2011-07-19,False,Villa_7
+1218,Andy Marshall,Andy,Marshall,33.0,Goalkeeper,,England,GB-ENG,1975-04-14,,51,188.0,86.0,2009-08-12,False,Villa_7
+52477,Nathan Baker,Nathan,Baker,2.0,Defender,,England,GB-ENG,1991-04-23,,35,188.0,75.0,2008-07-01,False,Villa_7
+13310,Stephen Warnock,Stephen,Warnock,3.0,Defender,,England,GB-ENG,1981-12-12,England,44,175.0,75.0,2009-08-27,False,Villa_7
+1764,Richard Dunne,Richard,Dunne,5.0,Defender,,Ireland,IE,1979-09-21,,46,188.0,89.0,2009-09-01,False,Villa_7
+58845,Ciaran Clark,Ciaran,Clark,6.0,Defender,Left,Ireland,IE,1989-09-26,,36,185.0,88.0,2008-12-03,False,Villa_7
+8380,James Collins,James,Collins,6.0,Defender,,Wales,GB-WLS,1983-08-23,,43,188.0,83.0,2009-09-01,False,Villa_7
+15405,Alan Hutton,Alan,Hutton,21.0,Defender,,Scotland,GB-SCT,1984-11-30,Scotland,41,185.0,72.0,2011-08-31,False,Villa_7
+17468,Carlos Cuellar,Carlos Javier,Cuéllar Jiménez,24.0,Defender,,Spain,ES,1981-08-23,Spain,45,190.0,84.0,2008-08-12,False,Villa_7
+45139,Eric Lichaj,Eric,Lichaj,30.0,Defender,,United States,US,1988-11-17,USA,37,175.0,70.0,2007-08-01,False,Villa_7
+63426,Enda Stevens,Enda,Stevens,35.0,Defender,Left,Ireland,IE,1990-07-09,Republic of Ireland,36,183.0,78.0,2012-01-03,False,Villa_7
+110403,Derrick Williams,Derrick,Williams,37.0,Defender,Left,Ireland,IE,1993-01-17,Germany,33,180.0,75.0,2011-12-21,False,Villa_7
+49493,Chris Herd,Chris,Herd,,Midfielder,,Australia,AU,1989-04-04,Australia,37,173.0,76.0,2007-07-01,False,Villa_7
+114283,Jack Grealish,Jack,Grealish,10.0,Midfielder,Right,England,GB-ENG,1995-09-10,England,30,175.0,76.0,2011-07-01,False,Villa_7
+51938,Marc Albrighton,Marc,Albrighton,12.0,Midfielder,Right,England,GB-ENG,1989-11-18,England,36,175.0,74.0,2008-07-01,False,Villa_7
+41823,Fabian Delph,Fabian,Delph,16.0,Midfielder,Left,England,GB-ENG,1989-11-21,England,36,174.0,60.0,2009-08-05,False,Villa_7
+15154,Jean Makoun,Jean,Makoun,17.0,Midfielder,,Cameroon,CM,1983-05-29,Cameroon,43,173.0,65.0,2011-01-15,False,Villa_7
+2160,Stiliyan Petrov,Stiliyan,Petrov,19.0,Midfielder,,Bulgaria,BG,1979-07-05,,47,183.0,69.0,2006-08-30,False,Villa_7
+77800,Gary Gardner,Gary,Gardner,25.0,Midfielder,Right,England,GB-ENG,1992-06-29,England,34,186.0,82.0,2009-07-01,False,Villa_7
+114042,Samir Carruthers,Samir,Carruthers,25.0,Midfielder,Right,Ireland,IE,1993-04-04,,33,173.0,70.0,2011-07-01,False,Villa_7
+18737,Charles N'Zogbia,Charles,N'Zogbia,28.0,Midfielder,,France,FR,1986-05-28,,40,170.0,70.0,2011-07-29,False,Villa_7
+90590,Daniel Johnson,Daniel,Johnson,36.0,Midfielder,Left,Jamaica,JM,1992-10-08,Jamaica,33,174.0,67.0,2010-07-01,False,Villa_7
+20481,Stephen Ireland,Stephen,Ireland,40.0,Midfielder,,Ireland,IE,1986-08-22,,40,173.0,67.0,2010-08-18,False,Villa_7
+59013,Barry Bannan,Barry,Bannan,42.0,Midfielder,,Scotland,GB-SCT,1989-12-01,Scotland,36,170.0,60.0,2008-07-01,False,Villa_7
+80979,Andreas Weimann,Andreas,Weimann,10.0,Forward,,Austria,AT,1991-08-05,Austria,35,179.0,76.0,2009-06-01,False,Villa_7
+27450,Gabriel Agbonlahor,Gabriel,Agbonlahor,11.0,Forward,,England,GB-ENG,1986-10-13,,39,180.0,76.0,2004-07-01,False,Villa_7
+1765,Emile Heskey,Emile,Heskey,18.0,Forward,,England,GB-ENG,1978-01-11,,48,188.0,82.0,2009-01-23,False,Villa_7
+10738,Darren Bent,Darren,Bent,19.0,Forward,,England,GB-ENG,1984-02-06,,42,180.0,73.0,2011-01-18,False,Villa_7
+51484,Nathan Delfouneso,Nathan,Delfouneso,38.0,Forward,,England,GB-ENG,1991-02-02,,35,186.0,69.0,2008-07-01,False,Villa_7
+106602,Graham Burke,Graham,Burke,38.0,Forward,Right,Ireland,IE,1993-09-21,Republic of Ireland,32,180.0,75.0,2011-07-01,False,Villa_7
+9089,Ben Foster,Ben,Foster,,Goalkeeper,Right,England,GB-ENG,1983-04-03,England,43,193.0,79.0,2011-07-29,True,West_Brom_35
+18151,Marton Fülöp,Marton,Fulop,13.0,Goalkeeper,,Hungary,HU,1983-05-03,,43,196.0,92.0,2011-08-07,False,West_Brom_35
+12086,Boaz Myhill,Boaz,Myhill,13.0,Goalkeeper,,Wales,GB-WLS,1982-11-09,,43,191.0,91.0,2010-07-30,False,West_Brom_35
+38219,Luke Daniels,Luke,Daniels,19.0,Goalkeeper,Right,England,GB-ENG,1988-01-05,England,38,185.0,81.0,2004-07-01,False,West_Brom_35
+41753,Joe Mattock,Joe,Mattock,2.0,Defender,,England,GB-ENG,1990-05-15,,36,181.0,78.0,2009-08-10,False,West_Brom_35
+3332,Steven Reid,Steven,Reid,2.0,Defender,,Ireland,IE,1981-03-10,,45,180.0,75.0,2010-05-26,False,West_Brom_35
+39253,Jonas Olsson,Jonas,Olsson,3.0,Defender,Left,Sweden,SE,1983-03-10,Sweden,43,193.0,84.0,2008-09-01,False,West_Brom_35
+14278,Liam Ridgewell,Liam,Ridgewell,6.0,Defender,,England,GB-ENG,1984-07-21,England,42,188.0,80.0,2012-01-31,False,West_Brom_35
+37269,Gonzalo Jara,Gonzalo,Jara,18.0,Defender,Right,Chile,CL,1985-08-29,Chile,41,178.0,77.0,2009-08-25,False,West_Brom_35
+5750,Nicky Shorey,Nicky,Shorey,20.0,Defender,,England,GB-ENG,1981-02-19,,45,175.0,67.0,2010-08-07,False,West_Brom_35
+153475,Liam O'Neil,Liam,O'Neil,20.0,Defender,,England,GB-ENG,1993-07-31,,33,181.0,80.0,2011-07-01,False,West_Brom_35
+19272,Gareth McAuley,Gareth,McAuley,23.0,Defender,,Northern Ireland,GB-NIR,1979-12-05,,46,191.0,90.0,2011-07-01,False,West_Brom_35
+60232,Craig Dawson,Craig,Dawson,25.0,Defender,Right,England,GB-ENG,1990-05-06,England,36,188.0,82.0,2010-08-31,False,West_Brom_35
+76358,James Hurst,James,Hurst,26.0,Defender,,England,GB-ENG,1992-01-31,,34,183.0,77.0,2010-08-31,False,West_Brom_35
+11467,Billy Jones,Billy,Jones,28.0,Defender,,England,GB-ENG,1987-03-24,,39,181.0,77.0,2011-07-01,False,West_Brom_35
+27348,Gabriel Tamas,Gabriel,Tamas,30.0,Defender,Both,Romania,RO,1983-11-09,Romania,42,188.0,79.0,2010-06-19,False,West_Brom_35
+115559,Cameron Gayle,Cameron,Gayle,41.0,Defender,,England,GB-ENG,1992-11-22,,33,181.0,70.0,2011-07-01,False,West_Brom_35
+57069,Somen Tchoyi,Somen,Tchoyi,5.0,Midfielder,Right,Cameroon,CM,1983-03-29,Cameroon,43,190.0,90.0,2010-08-20,False,West_Brom_35
+18008,James Morrison,James,Morrison,7.0,Midfielder,,Scotland,GB-SCT,1986-05-25,,40,180.0,76.0,2007-08-07,False,West_Brom_35
+7670,Keith Andrews,Keith,Andrews,8.0,Midfielder,,Ireland,IE,1980-09-13,,45,183.0,78.0,2012-01-31,False,West_Brom_35
+19151,Chris Brunt,Chris,Brunt,11.0,Midfielder,,Northern Ireland,GB-NIR,1984-12-14,,41,187.0,85.0,2007-08-15,False,West_Brom_35
+12765,Jerome Thomas,Jerome,Thomas,14.0,Midfielder,,England,GB-ENG,1983-03-23,England,43,178.0,79.0,2009-08-14,False,West_Brom_35
+79843,George Thorne,George,Thorne,15.0,Midfielder,,England,GB-ENG,1993-01-04,,33,188.0,83.0,2009-07-01,False,West_Brom_35
+84508,Scott Allan,Scott,Allan,16.0,Midfielder,Right,Scotland,GB-SCT,1991-11-28,Scotland,34,175.0,70.0,2012-01-09,False,West_Brom_35
+20141,Graham Dorrans,Graham,Dorrans,17.0,Midfielder,Both,Scotland,GB-SCT,1987-05-05,,39,175.0,65.0,2008-07-04,False,West_Brom_35
+39895,Youssouf Mulumbu,Youssouf,Mulumbu,21.0,Midfielder,,DR Congo,CD,1987-01-25,,39,177.0,65.0,2009-06-10,False,West_Brom_35
+18430,Zoltán Gera,Zoltán,Gera,22.0,Midfielder,Both,Hungary,HU,1979-04-22,Hungary,47,183.0,75.0,2011-08-02,False,West_Brom_35
+81130,Sam Mantom,Sam,Mantom,27.0,Midfielder,,England,GB-ENG,1992-02-20,,34,175.0,75.0,2010-02-01,False,West_Brom_35
+16210,Paul Scharner,Paul,Scharner,33.0,Midfielder,Right,Austria,AT,1980-03-11,Austria,46,191.0,81.0,2010-08-30,False,West_Brom_35
+98760,Kemar Roofe,Kemar,Roofe,34.0,Midfielder,Right,Jamaica,JM,1993-01-06,England,33,178.0,65.0,2010-07-01,False,West_Brom_35
+61600,Romaine Sawyers,Romaine,Sawyers,35.0,Midfielder,Right,St Kitts & Nevis,KN,1991-11-02,England,34,175.0,67.0,2009-05-20,False,West_Brom_35
+81132,Kayleden Brown,Kayleden,Brown,37.0,Midfielder,,Wales,GB-WLS,1992-04-15,England,34,187.0,80.0,2009-07-01,False,West_Brom_35
+20452,Shane Long,Shane,Long,9.0,Forward,Right,Ireland,IE,1987-01-22,Republic of Ireland,39,178.0,81.0,2011-08-09,False,West_Brom_35
+91972,Saido Berahino,Saido,Berahino,18.0,Forward,Right,Burundi,BI,1993-08-04,Burundi,33,180.0,82.0,2010-07-01,False,West_Brom_35
+26900,Peter Odemwingie,Peter,Odemwingie,24.0,Forward,Both,Nigeria,NG,1981-07-15,Uzbekistan,45,182.0,75.0,2010-08-20,False,West_Brom_35
+27440,Simon Cox,Simon,Cox,31.0,Forward,Left,Ireland,IE,1987-04-28,England,39,180.0,70.0,2009-07-08,False,West_Brom_35
+14279,Marc-Antoine Fortuné,Marc-Antoine,Fortuné,32.0,Forward,,France,FR,1981-07-02,,45,183.0,81.0,2010-08-27,False,West_Brom_35
+60689,Chris Wood,Chris,Wood,39.0,Forward,Right,New Zealand,NZ,1991-12-07,New Zealand,34,191.0,81.0,2009-04-10,False,West_Brom_35
+73472,Lateef Elford-Alliyu,Lateef,Elford-Alliyu,41.0,Forward,,Nigeria,NG,1992-06-01,,34,173.0,69.0,2009-07-01,False,West_Brom_35
+20673,Roman Bednár,Roman,Bednár,43.0,Forward,,Czech Republic,CZ,1983-03-26,,43,190.0,84.0,2007-08-31,False,West_Brom_35
+5543,Chris Kirkland,Chris,Kirkland,1.0,Goalkeeper,,England,GB-ENG,1981-05-02,,45,191.0,74.0,2006-10-27,False,Wigan_111
+2521,Mike Pollitt,Michael,Pollitt,12.0,Goalkeeper,,England,GB-ENG,1972-02-29,,54,193.0,76.0,2005-07-01,False,Wigan_111
+80282,Lee Nicholls,Lee,Nicholls,13.0,Goalkeeper,,England,GB-ENG,1992-10-05,,33,196.0,94.0,2009-07-01,False,Wigan_111
+28491,Ali Al Habsi,Ali Abdullah,Harib Al Habsi,26.0,Goalkeeper,,Oman,OM,1981-12-30,Oman,44,194.0,80.0,2011-07-04,False,Wigan_111
+15498,Steve Gohouri,Steve,Gohouri,2.0,Defender,Right,Cote d’Ivoire,CI,1981-02-08,Côte d'Ivoire,45,190.0,85.0,2010-01-12,False,Wigan_111
+43035,Antolín Alcáraz,Antolín,Alcáraz,3.0,Defender,Right,Paraguay,PY,1982-07-30,Paraguay,44,187.0,81.0,2010-07-12,False,Wigan_111
+11911,Gary Caldwell,Gary,Caldwell,5.0,Defender,,Scotland,GB-SCT,1982-04-12,,44,180.0,74.0,2010-01-13,False,Wigan_111
+3296,Emmerson Boyce,Emmerson,Boyce,17.0,Defender,,Barbados,BB,1979-09-24,,46,180.0,73.0,2006-08-01,False,Wigan_111
+16234,Ronnie Stam,Ronnie,Stam,23.0,Defender,,Netherlands,NL,1984-06-18,Netherlands,42,175.0,62.0,2010-07-30,False,Wigan_111
+48730,Piscu,Adrián,López Rodríguez,24.0,Defender,Right,Spain,ES,1987-02-25,Spain,39,183.0,88.0,2011-01-01,False,Wigan_111
+74235,Román Golobart,Román,Golobart,25.0,Defender,Right,Spain,ES,1992-03-21,Spain,34,193.0,89.0,2009-08-06,False,Wigan_111
+83325,Jordan Mustoe,Jordan,Mustoe,27.0,Defender,,England,GB-ENG,1991-01-28,England,35,179.0,73.0,2009-07-01,False,Wigan_111
+59745,Robert Kiernan,Robert,Kiernan,30.0,Defender,,Ireland,IE,1991-01-13,England,35,185.0,84.0,2011-07-01,False,Wigan_111
+34285,Maynor Figueroa,Maynor,Figueroa,31.0,Defender,Left,Honduras,HN,1983-05-02,Honduras,43,182.0,85.0,2008-12-30,False,Wigan_111
+92444,Jordan Robinson,Jordan,Robinson,32.0,Defender,,England,GB-ENG,1991-04-28,,35,188.0,82.0,2010-07-01,False,Wigan_111
+92806,Adam Buxton,Adam,Buxton,43.0,Defender,,England,GB-ENG,1992-05-12,,34,185.0,81.0,2010-07-01,False,Wigan_111
+92807,Callum Morris,Callum,Morris,51.0,Defender,Right,England,GB-ENG,1992-09-01,,34,187.0,80.0,2010-07-01,False,Wigan_111
+78791,Adam Dawson,Adam,Dawson,,Midfielder,,England,GB-ENG,1992-10-05,,33,175.0,,2011-07-01,False,Wigan_111
+50472,James McCarthy,James,McCarthy,4.0,Midfielder,Right,Ireland,IE,1990-11-12,Scotland,35,180.0,72.0,2009-07-21,False,Wigan_111
+19556,David Jones,David,Jones,6.0,Midfielder,,England,GB-ENG,1984-11-04,,41,185.0,80.0,2011-08-02,False,Wigan_111
+66583,Hendry Thomas,Hendry,Thomas,6.0,Midfielder,,Honduras,HN,1985-02-23,Honduras,41,181.0,80.0,2009-07-03,False,Wigan_111
+14469,Albert Crusat,Albert,Crusat,7.0,Midfielder,Left,Spain,ES,1982-05-13,Spain,44,165.0,65.0,2011-08-30,False,Wigan_111
+16045,Ben Watson,Ben,Watson,8.0,Midfielder,,England,GB-ENG,1985-07-09,,41,178.0,68.0,2009-01-26,False,Wigan_111
+9110,Shaun Maloney,Shaun,Maloney,10.0,Midfielder,,Scotland,GB-SCT,1983-01-24,,43,170.0,69.0,2011-08-31,False,Wigan_111
+49013,Victor Moses,Victor,Moses,11.0,Midfielder,Right,Nigeria,NG,1990-12-12,Nigeria,35,177.0,79.0,2010-02-01,False,Wigan_111
+50023,Jordi Gómez,Jordi,Gómez García-Penche,14.0,Midfielder,,Spain,ES,1985-05-24,,41,178.0,74.0,2009-07-01,False,Wigan_111
+61538,Callum McManaman,Callum,McManaman,15.0,Midfielder,,England,GB-ENG,1991-04-25,,35,175.0,74.0,2008-07-01,False,Wigan_111
+50471,James McArthur,James,McArthur,16.0,Midfielder,Right,Scotland,GB-SCT,1987-10-07,Scotland,38,178.0,75.0,2010-07-23,False,Wigan_111
+28147,Mohamed Diamé,Mohamed,Diamé,21.0,Midfielder,Right,Senegal,SN,1987-06-14,France,39,184.0,86.0,2009-08-05,False,Wigan_111
+33298,Jean Beausejour,Jean,Beausejour,22.0,Midfielder,Left,Chile,CL,1984-06-01,Chile,42,178.0,83.0,2012-01-25,False,Wigan_111
+92803,Daniel Redmond,Daniel,Redmond,28.0,Midfielder,,England,GB-ENG,1991-03-02,England,35,175.0,67.0,2010-07-01,False,Wigan_111
+106348,Nouha Dicko,Nouha,Dicko,29.0,Midfielder,Right,Mali,ML,1992-05-14,France,34,173.0,74.0,2011-08-31,False,Wigan_111
+124077,Ryan Watson,Ryan,Watson,38.0,Midfielder,,England,GB-ENG,1993-07-07,,33,185.0,73.0,2011-07-01,False,Wigan_111
+59123,Joe Holt,Joe,Holt,40.0,Midfielder,,England,GB-ENG,1990-02-01,,36,178.0,66.0,2009-01-01,False,Wigan_111
+49724,Franco Di Santo,Franco,Di Santo,9.0,Forward,Right,Argentina,AR,1989-04-07,Argentina,37,193.0,88.0,2010-08-31,False,Wigan_111
+55415,Conor Sammon,Conor,Sammon,18.0,Forward,Right,Ireland,IE,1986-11-06,Republic of Ireland,39,186.0,80.0,2011-01-31,False,Wigan_111
+49305,Mauro Boselli,Mauro,Boselli,19.0,Forward,Right,Argentina,AR,1985-05-22,Argentina,41,180.0,79.0,2010-06-29,False,Wigan_111
+37334,Hugo Rodallega,Hugo,Rodallega,20.0,Forward,Right,Colombia,CO,1985-07-25,Colombia,41,181.0,80.0,2009-01-28,False,Wigan_111
+20066,Wayne Hennessey,Wayne,Hennessey,1.0,Goalkeeper,Right,Wales,GB-WLS,1987-01-24,Wales,39,198.0,90.0,2002-08-01,False,Wolves_39
+17687,Carl Ikeme,Carl,Ikeme,1.0,Goalkeeper,,Nigeria,NG,1986-06-08,,40,188.0,86.0,2003-07-01,False,Wolves_39
+115567,Aaron McCarey,Aaron,McCarey,13.0,Goalkeeper,,Ireland,IE,1992-01-14,,34,185.0,93.0,2011-07-01,False,Wolves_39
+38251,Dorus de Vries,Dorus,de Vries,31.0,Goalkeeper,Right,Netherlands,NL,1980-12-29,Netherlands Antilles,45,180.0,76.0,2011-07-01,False,Wolves_39
+8358,Roger Johnson,Roger,Johnson,,Defender,,England,GB-ENG,1983-04-28,,43,191.0,70.0,2011-07-13,False,Wolves_39
+87835,Matt Doherty,Matt,Doherty,2.0,Defender,Right,Ireland,IE,1992-01-16,Republic of Ireland,34,185.0,80.0,2010-08-19,False,Wolves_39
+19084,George Elokobi,George,Elokobi,3.0,Defender,,Cameroon,CM,1986-01-31,,40,185.0,84.0,2008-01-31,False,Wolves_39
+18832,Richard Stearman,Richard,Stearman,5.0,Defender,Right,England,GB-ENG,1987-08-19,England,39,191.0,73.0,2008-07-01,False,Wolves_39
+1989,Jody Craddock,Jody,Craddock,6.0,Defender,,England,GB-ENG,1975-07-25,,51,185.0,78.0,2003-07-31,False,Wolves_39
+77610,Danny Batth,Danny,Batth,6.0,Defender,Right,England,GB-ENG,1990-09-21,England,35,191.0,82.0,2009-07-01,False,Wolves_39
+19008,Christophe Berra,Christophe,Berra,16.0,Defender,,Scotland,GB-SCT,1985-01-31,,41,186.0,81.0,2009-02-02,False,Wolves_39
+44528,Steven Mouyokolo,Steven,Mouyokolo,21.0,Defender,,France,FR,1987-01-24,,39,190.0,86.0,2010-06-18,False,Wolves_39
+42744,Sebastien Bassong,Sebastien,Bassong,21.0,Defender,,Cameroon,CM,1986-07-09,,40,187.0,73.0,2012-01-31,True,Wolves_39
+95300,Jamie Reckord,Jamie,Reckord,22.0,Defender,,England,GB-ENG,1992-03-09,,34,178.0,75.0,2010-07-01,False,Wolves_39
+92178,Ethan Ebanks-Landell,Ethan,Ebanks-Landell,23.0,Defender,,England,GB-ENG,1992-12-16,,33,188.0,86.0,2010-07-01,False,Wolves_39
+37847,Ronald Zubar,Ronald,Zubar,23.0,Defender,,Guadeloupe,GP,1985-09-20,Guadeloupe,40,186.0,84.0,2009-07-03,False,Wolves_39
+115560,Michael Ihiekwe,Michael,Ihiekwe,24.0,Defender,,England,GB-ENG,1992-11-20,England,33,185.0,80.0,2011-07-01,False,Wolves_39
+14947,Kevin Foley,Kevin,Foley,32.0,Defender,,Ireland,IE,1984-11-01,,41,175.0,70.0,2007-08-14,False,Wolves_39
+28568,Jamie O'Hara,Jamie,O'Hara,,Midfielder,,England,GB-ENG,1986-09-25,,39,180.0,72.0,2011-07-01,False,Wolves_39
+40616,Stephen Ward,Stephen,Ward,,Midfielder,,Ireland,IE,1985-08-20,,41,184.0,82.0,2007-01-01,False,Wolves_39
+105190,Anthony Forde,Anthony,Forde,,Midfielder,,Ireland,IE,1993-11-16,,32,186.0,76.0,2011-07-01,False,Wolves_39
+16236,David Edwards,David,Edwards,4.0,Midfielder,Right,Wales,GB-WLS,1986-02-03,England,40,183.0,78.0,2008-01-10,False,Wolves_39
+15944,Michael Kightly,Michael,Kightly,7.0,Midfielder,,England,GB-ENG,1986-01-24,,40,173.0,71.0,2007-01-01,False,Wolves_39
+78774,David Davis,David,Davis,8.0,Midfielder,,England,GB-ENG,1991-02-20,,35,173.0,77.0,2009-07-01,False,Wolves_39
+10561,Karl Henry,Karl,Henry,8.0,Midfielder,,England,GB-ENG,1982-11-26,England,43,183.0,76.0,2006-08-02,False,Wolves_39
+7635,Stephen Hunt,Stephen,Hunt,12.0,Midfielder,,Ireland,IE,1981-08-01,,45,175.0,79.0,2010-07-01,False,Wolves_39
+18818,Matthew Jarvis,Matthew,Jarvis,17.0,Midfielder,,England,GB-ENG,1986-05-22,,40,173.0,70.0,2007-06-20,False,Wolves_39
+114041,Jack Price,Jack,Price,19.0,Midfielder,Right,England,GB-ENG,1992-12-19,,33,170.0,67.0,2011-07-01,False,Wolves_39
+40660,Adam Hammill,Adam,Hammill,19.0,Midfielder,,England,GB-ENG,1988-01-25,,38,180.0,73.0,2011-01-20,False,Wolves_39
+41208,Nenad Milijas,Nenad,Milijas,20.0,Midfielder,Left,Serbia,RS,1983-04-30,Yugoslavia,43,185.0,81.0,2009-06-14,False,Wolves_39
+40231,Eggert Jónsson,Eggert,Jónsson,22.0,Midfielder,Right,Iceland,IS,1988-08-18,Iceland,38,188.0,81.0,2012-01-01,False,Wolves_39
+44302,Adlène Guédioura,Adlène,Guédioura,34.0,Midfielder,Right,Algeria,DZ,1985-11-12,France,40,186.0,81.0,2010-01-25,False,Wolves_39
+113950,Louis Harris,Louis,Harris,38.0,Midfielder,,England,GB-ENG,1992-12-07,,33,183.0,79.0,2011-07-01,False,Wolves_39
+76360,Nathaniel Méndez-Laing,Nathaniel,Méndez-Laing,44.0,Midfielder,Right,Guatemala,GT,1992-04-15,England,34,180.0,77.0,2009-08-01,False,Wolves_39
+83701,Johnny Gorman,Johnny,Gorman,46.0,Midfielder,,Northern Ireland,GB-NIR,1992-10-26,,33,175.0,70.0,2012-03-23,False,Wolves_39
+57544,Leigh Griffiths,Leigh,Griffiths,9.0,Forward,,Scotland,GB-SCT,1990-08-20,Scotland,36,180.0,76.0,2011-01-31,False,Wolves_39
+19557,Sylvan Ebanks-Blake,Sylvan,Ebanks-Blake,9.0,Forward,,England,GB-ENG,1986-03-29,,40,178.0,84.0,2008-01-10,False,Wolves_39
+18953,Steven Fletcher,Steven,Fletcher,10.0,Forward,,Scotland,GB-SCT,1987-03-26,,39,186.0,76.0,2010-06-04,False,Wolves_39
+87157,Jake Cassidy,Jake,Cassidy,16.0,Forward,,Wales,GB-WLS,1993-02-09,,33,178.0,71.0,2010-08-17,False,Wolves_39
+20450,Kevin Doyle,Kevin,Doyle,16.0,Forward,,Ireland,IE,1983-09-18,,42,180.0,79.0,2009-07-01,False,Wolves_39
+40399,Sam Vokes,Sam,Vokes,18.0,Forward,,Wales,GB-WLS,1989-10-21,,36,186.0,90.0,2008-05-31,False,Wolves_39
+109641,Liam McAlinden,Liam,McAlinden,20.0,Forward,,Ireland,IE,1993-09-26,Northern Ireland,32,185.0,74.0,2011-07-01,False,Wolves_39
+80996,Sam Winnall,Sam,Winnall,37.0,Forward,,England,GB-ENG,1991-01-19,England,35,175.0,71.0,2010-07-01,False,Wolves_39
+57126,Ashley Hemmings,Ashley,Hemmings,40.0,Forward,,England,GB-ENG,1991-03-03,,35,170.0,72.0,2008-07-01,False,Wolves_39

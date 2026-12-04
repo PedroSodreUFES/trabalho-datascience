@@ -1,0 +1,13 @@
+element,position,player_code,first_name,second_name,fixture_code,total_points,modified,minutes,goals_scored,assists,clean_sheets,goals_conceded,own_goals,penalties_saved,penalties_missed,yellow_cards,red_cards,saves,bonus,bps,influence,creativity,threat,ict_index,clearances_blocks_interceptions,recoveries,tackles,defensive_contribution,starts,expected_goals,expected_assists,expected_goal_involvements,expected_goals_conceded,value,transfers_balance,selected,transfers_in,transfers_out,team_code
+82,GKP,200720,Caoimhín,Kelleher,2645196,7,False,90,0,0,1,0,0,0,0,0,0,4,0,34,31.4,0.0,0.0,3.1,0,5,0,0,1,0.00,0.01,0.01,0.57,50,0,513912,0,0,94
+82,GKP,200720,Caoimhín,Kelleher,2645210,2,False,90,0,0,0,1,0,0,0,0,0,1,0,7,9.4,0.0,0.0,0.9,2,4,0,0,1,0.00,0.00,0.00,1.46,50,54510,649790,74434,19924,94
+82,GKP,200720,Caoimhín,Kelleher,2645216,2,False,90,0,0,0,1,0,0,0,0,0,2,0,10,16.8,0.0,0.0,1.7,2,6,0,0,1,0.00,0.00,0.00,1.71,50,54758,832099,113703,58945,94
+82,GKP,200720,Caoimhín,Kelleher,2645225,3,False,90,0,0,0,2,0,0,0,0,0,8,0,19,44.0,0.0,0.0,4.4,1,11,0,0,1,0.00,0.00,0.00,1.75,50,-23973,702931,34374,58347,94
+82,GKP,200720,Caoimhín,Kelleher,2645236,6,False,90,0,0,1,0,0,0,0,0,0,2,0,27,16.4,0.0,0.0,1.6,2,8,0,0,1,0.00,0.00,0.00,0.83,50,-53924,649762,9126,63050,94
+82,GKP,200720,Caoimhín,Kelleher,2645246,2,False,90,0,0,0,2,0,0,0,0,0,5,0,17,44.4,0.0,0.0,4.4,2,10,0,0,1,0.00,0.00,0.00,2.28,50,7746,675593,40998,33252,94
+82,GKP,200720,Caoimhín,Kelleher,2645256,2,False,90,0,0,0,2,0,0,0,0,0,3,0,8,18.0,0.0,0.0,1.8,2,13,0,0,1,0.00,0.00,0.00,1.64,50,-11835,664835,15265,27100,94
+82,GKP,200720,Caoimhín,Kelleher,2645270,2,False,90,0,0,0,1,0,0,0,0,0,1,0,6,12.4,0.0,0.0,1.2,0,4,0,0,1,0.00,0.01,0.01,1.57,50,21746,694675,41426,19680,94
+82,GKP,200720,Caoimhín,Kelleher,2645277,7,False,90,0,0,1,0,0,0,0,0,0,1,1,25,8.4,0.0,0.0,0.8,0,12,0,0,1,0.00,0.00,0.00,0.86,50,-1047,714170,22714,23761,94
+82,GKP,200720,Caoimhín,Kelleher,2645286,2,False,90,0,0,0,2,0,0,0,0,0,4,0,12,30.0,0.0,0.0,3.0,1,13,0,0,1,0.00,0.02,0.02,2.11,50,-19077,670511,4656,23733,94
+82,GKP,200720,Caoimhín,Kelleher,2645297,6,False,90,0,0,1,0,0,0,0,0,0,2,0,29,15.8,0.0,0.0,1.6,0,9,0,0,1,0.00,0.00,0.00,0.23,50,-13505,659972,5007,18512,94
+82,GKP,200720,Caoimhín,Kelleher,2645312,7,False,90,0,0,1,0,0,0,0,0,0,5,0,36,43.6,0.0,0.0,4.4,0,11,0,0,1,0.00,0.00,0.00,2.39,50,6360,667418,19223,12863,94
